@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-11-28T03:57:04.675654+00:00",
+  "updated_utc": "2026-11-28T20:03:02.572304+00:00",
   "entries": [
-    {
-      "title": "Charlotte Flair's Fiercest Facts You Didn't Know",
-      "opener": "Charlotte Flair: Fact or Fiction?",
-      "cta": "",
-      "trend": "Charlotte Flair",
-      "utc": "2026-10-05T00:44:46.141135+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Charlotte Flair's Fiercest Facts You Didn't Know",
-      "opener": "Charlotte Flair: Fact or Fiction?",
-      "cta": "Agree on Charlotte Flair? Reply in comments.",
-      "trend": "Charlotte Flair",
-      "utc": "2026-10-05T00:51:45.104643+00:00",
-      "source": "upload.success",
-      "app_id": "charlotte_flair",
-      "youtube_id": "zCc0bWuwLAo"
-    },
     {
       "title": "Knicks vs 76ers Viral Moment Shocks Fans",
       "opener": "Biggest highlight from Knicks vs 76ers!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "chatgpt_plus_pricing_update",
       "youtube_id": "BqS0OcaqEtA"
+    },
+    {
+      "title": "OpenAI GPT-5 Release Rumors Won't Boost ROI Yet",
+      "opener": "GPT-5 hype misses the real profit impact today",
+      "cta": "",
+      "trend": "OpenAI GPT-5 release rumors",
+      "utc": "2026-11-28T19:54:14.955102+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "OpenAI GPT-5 Release Rumors Won't Boost ROI Yet",
+      "opener": "GPT-5 hype misses the real profit impact today",
+      "cta": "Is upgrading to GPT-5 worth your business budget?",
+      "trend": "OpenAI GPT-5 release rumors",
+      "utc": "2026-11-28T20:03:02.570585+00:00",
+      "source": "upload.success",
+      "app_id": "openai_gpt_5_release_rumors",
+      "youtube_id": "ggbm2EkxvNM"
     }
   ]
 }

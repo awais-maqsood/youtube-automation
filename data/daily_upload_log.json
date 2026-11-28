@@ -1322,16 +1322,22 @@
       ]
     },
     "2026-11-28": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-11-28T03:57:04.677287+00:00",
           "title": "Why ChatGPT Plus Pricing Update Matters to Users",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-11-28T20:03:02.574557+00:00",
+          "title": "OpenAI GPT-5 Release Rumors Won't Boost ROI Yet",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-11-28T03:57:04.677306+00:00"
+  "updated_utc": "2026-11-28T20:03:02.574585+00:00"
 }
