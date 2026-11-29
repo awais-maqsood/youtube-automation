@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-11-28T20:03:02.572304+00:00",
+  "updated_utc": "2026-11-29T03:07:27.783929+00:00",
   "entries": [
-    {
-      "title": "Knicks vs 76ers Viral Moment Shocks Fans",
-      "opener": "Biggest highlight from Knicks vs 76ers!",
-      "cta": "",
-      "trend": "Knicks vs 76ers",
-      "utc": "2026-10-05T23:07:57.234384+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Knicks vs 76ers Viral Moment Shocks Fans",
-      "opener": "Biggest highlight from Knicks vs 76ers!",
-      "cta": "What’s your take on this viral highlight?",
-      "trend": "Knicks vs 76ers",
-      "utc": "2026-10-05T23:14:58.099693+00:00",
-      "source": "upload.success",
-      "app_id": "knicks_vs_76ers",
-      "youtube_id": "hR-xs5U5hOM"
-    },
     {
       "title": "Croatia vs Spain: Why Spain Was Outplayed",
       "opener": "Spain lost control like never before",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "openai_gpt_5_release_rumors",
       "youtube_id": "ggbm2EkxvNM"
+    },
+    {
+      "title": "Watch This: How Google Gemini AI Saves You Money",
+      "opener": "Google Gemini AI now boosts your cost savings",
+      "cta": "",
+      "trend": "Google Gemini AI",
+      "utc": "2026-11-29T02:57:47.331909+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Watch This: How Google Gemini AI Saves You Money",
+      "opener": "Google Gemini AI now boosts your cost savings",
+      "cta": "Are you adjusting your AI usage for cost savings?",
+      "trend": "Google Gemini AI",
+      "utc": "2026-11-29T03:07:27.781201+00:00",
+      "source": "upload.success",
+      "app_id": "google_gemini_ai",
+      "youtube_id": "0tQjSZChUEM"
     }
   ]
 }
