@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-11-29T03:07:27.783929+00:00",
+  "updated_utc": "2026-11-29T20:31:50.847187+00:00",
   "entries": [
-    {
-      "title": "Croatia vs Spain: Why Spain Was Outplayed",
-      "opener": "Spain lost control like never before",
-      "cta": "",
-      "trend": "Croatia vs Spain",
-      "utc": "2026-10-06T18:17:24.583981+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Croatia vs Spain: Why Spain Was Outplayed",
-      "opener": "Spain lost control like never before",
-      "cta": "Did Croatia vs Spain surprise you? Comment below.",
-      "trend": "Croatia vs Spain",
-      "utc": "2026-10-06T18:25:05.996569+00:00",
-      "source": "upload.success",
-      "app_id": "croatia_vs_spain",
-      "youtube_id": "UmGX6dQbp28"
-    },
     {
       "title": "Colombia vs Peru Controversy Timeline Explained",
       "opener": "Here’s all the drama in Colombia vs Peru",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_gemini_ai",
       "youtube_id": "0tQjSZChUEM"
+    },
+    {
+      "title": "Tesla FSD subscription cost hit harder than expected",
+      "opener": "Monthly fees for Tesla’s AI driving raise profit questions",
+      "cta": "",
+      "trend": "Tesla FSD subscription cost",
+      "utc": "2026-11-29T20:22:35.781829+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Tesla FSD subscription cost hit harder than expected",
+      "opener": "Monthly fees for Tesla’s AI driving raise profit questions",
+      "cta": "Should you choose Tesla’s FSD subscription or full purchase?",
+      "trend": "Tesla FSD subscription cost",
+      "utc": "2026-11-29T20:31:50.845104+00:00",
+      "source": "upload.success",
+      "app_id": "tesla_fsd_subscription_cost",
+      "youtube_id": "YYdVrj6cHrI"
     }
   ]
 }

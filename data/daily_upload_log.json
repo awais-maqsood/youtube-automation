@@ -1310,16 +1310,22 @@
       ]
     },
     "2026-11-29": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-11-29T03:07:27.787017+00:00",
           "title": "Watch This: How Google Gemini AI Saves You Money",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-11-29T20:31:50.849739+00:00",
+          "title": "Tesla FSD subscription cost hit harder than expected",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-11-29T03:07:27.787075+00:00"
+  "updated_utc": "2026-11-29T20:31:50.849769+00:00"
 }
