@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-11-29T20:31:50.847187+00:00",
+  "updated_utc": "2026-11-30T03:26:01.311606+00:00",
   "entries": [
-    {
-      "title": "Colombia vs Peru Controversy Timeline Explained",
-      "opener": "Here’s all the drama in Colombia vs Peru",
-      "cta": "",
-      "trend": "Colombia vs Peru",
-      "utc": "2026-10-06T21:35:26.646689+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Colombia vs Peru Controversy Timeline Explained",
-      "opener": "Here’s all the drama in Colombia vs Peru",
-      "cta": "What’s your take on the Colombia vs Peru clash?",
-      "trend": "Colombia vs Peru",
-      "utc": "2026-10-06T21:42:36.832702+00:00",
-      "source": "upload.success",
-      "app_id": "colombia_vs_peru",
-      "youtube_id": "P7pWwmTkHGc"
-    },
     {
       "title": "Derek Jeter Wasn’t Always Baseball’s MVP",
       "opener": "Think you know Derek Jeter’s true record?",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "tesla_fsd_subscription_cost",
       "youtube_id": "YYdVrj6cHrI"
+    },
+    {
+      "title": "Watch Meta AI's Productivity Payoff for Business",
+      "opener": "Unlock value from Meta’s AI tech in work",
+      "cta": "",
+      "trend": "Meta AI",
+      "utc": "2026-11-30T03:18:14.935392+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Watch Meta AI's Productivity Payoff for Business",
+      "opener": "Unlock value from Meta’s AI tech in work",
+      "cta": "Can Meta AI tools really increase your ROI?",
+      "trend": "Meta AI",
+      "utc": "2026-11-30T03:26:01.310014+00:00",
+      "source": "upload.success",
+      "app_id": "meta_ai",
+      "youtube_id": "byR4xDED2HU"
     }
   ]
 }
