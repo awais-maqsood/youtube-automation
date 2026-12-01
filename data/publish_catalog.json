@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-11-30T03:26:01.311606+00:00",
+  "updated_utc": "2026-12-01T01:56:15.547329+00:00",
   "entries": [
-    {
-      "title": "Derek Jeter Wasn’t Always Baseball’s MVP",
-      "opener": "Think you know Derek Jeter’s true record?",
-      "cta": "",
-      "trend": "Derek Jeter",
-      "utc": "2026-10-07T01:24:41.351217+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Derek Jeter Wasn’t Always Baseball’s MVP",
-      "opener": "Think you know Derek Jeter’s true record?",
-      "cta": "Hot take on Derek Jeter? Write it in the comments.",
-      "trend": "Derek Jeter",
-      "utc": "2026-10-07T01:31:05.154756+00:00",
-      "source": "upload.success",
-      "app_id": "derek_jeter",
-      "youtube_id": "K5pzcJTi-wI"
-    },
     {
       "title": "Watch This: United States Midterm Election Facts",
       "opener": "Get the real scoop on US midterms",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "meta_ai",
       "youtube_id": "byR4xDED2HU"
+    },
+    {
+      "title": "Microsoft Copilot Office pricing impacts your business costs",
+      "opener": "Your Office bills just got a new AI factor",
+      "cta": "",
+      "trend": "Microsoft Copilot Office pricing",
+      "utc": "2026-12-01T01:46:37.595515+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Microsoft Copilot Office pricing impacts your business costs",
+      "opener": "Your Office bills just got a new AI factor",
+      "cta": "How will Microsoft Copilot pricing affect your software spend?",
+      "trend": "Microsoft Copilot Office pricing",
+      "utc": "2026-12-01T01:56:15.545256+00:00",
+      "source": "upload.success",
+      "app_id": "microsoft_copilot_office_pricing",
+      "youtube_id": "rwACxhDHsLU"
     }
   ]
 }
