@@ -1286,16 +1286,22 @@
       ]
     },
     "2026-12-02": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-02T10:49:13.008471+00:00",
           "title": "Should You Buy Tesla Stock Before December?",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-02T17:31:36.611899+00:00",
+          "title": "Amazon Prime Is Overpriced Compared to Alternatives",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-02T10:49:13.008496+00:00"
+  "updated_utc": "2026-12-02T17:31:36.611936+00:00"
 }

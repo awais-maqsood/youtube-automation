@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-02T10:49:13.006286+00:00",
+  "updated_utc": "2026-12-02T17:31:36.609239+00:00",
   "entries": [
-    {
-      "title": "Kimberly Guilfoyle Controversies Timeline Revealed",
-      "opener": "All major Kimberly Guilfoyle scandals here",
-      "cta": "",
-      "trend": "Kimberly Guilfoyle",
-      "utc": "2026-10-07T21:56:31.774589+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Kimberly Guilfoyle Controversies Timeline Revealed",
-      "opener": "All major Kimberly Guilfoyle scandals here",
-      "cta": "Would you share this about Kimberly Guilfoyle? Comment why.",
-      "trend": "Kimberly Guilfoyle",
-      "utc": "2026-10-07T22:03:32.667960+00:00",
-      "source": "upload.success",
-      "app_id": "kimberly_guilfoyle",
-      "youtube_id": "yUvubZwnaVs"
-    },
     {
       "title": "Spencer Jones Update: What You Need To Know",
       "opener": "Spencer Jones just made headlines again!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "tesla_stock",
       "youtube_id": "lFJEQo4hOgA"
+    },
+    {
+      "title": "Amazon Prime Is Overpriced Compared to Alternatives",
+      "opener": "Is Amazon Prime really the best deal anymore?",
+      "cta": "",
+      "trend": "Amazon Prime",
+      "utc": "2026-12-02T17:22:14.945852+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Amazon Prime Is Overpriced Compared to Alternatives",
+      "opener": "Is Amazon Prime really the best deal anymore?",
+      "cta": "Should you cancel Amazon Prime for cheaper options?",
+      "trend": "Amazon Prime",
+      "utc": "2026-12-02T17:31:36.607018+00:00",
+      "source": "upload.success",
+      "app_id": "amazon_prime",
+      "youtube_id": "WPOfph1Abl0"
     }
   ]
 }
