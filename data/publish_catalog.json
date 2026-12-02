@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-01T10:48:05.759263+00:00",
+  "updated_utc": "2026-12-02T10:49:13.006286+00:00",
   "entries": [
-    {
-      "title": "How Travis Kelce's Birthday Fueled Chiefs Win (Travis Kelce...",
-      "opener": "Look at Travis Kelce birthday Chiefs win first.",
-      "cta": "",
-      "trend": "Travis Kelce birthday Chiefs win",
-      "utc": "2026-10-07T19:17:08.000406+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "How Travis Kelce's Birthday Fueled Chiefs Win (Travis Kelce...",
-      "opener": "Look at Travis Kelce birthday Chiefs win first.",
-      "cta": "One-line read on Travis Kelce birthday Chiefs win — leave a comment.",
-      "trend": "Travis Kelce birthday Chiefs win",
-      "utc": "2026-10-07T19:24:23.789798+00:00",
-      "source": "upload.success",
-      "app_id": "travis_kelce_birthday_chiefs_win",
-      "youtube_id": "WvmiBs5hRmc"
-    },
     {
       "title": "Kimberly Guilfoyle Controversies Timeline Revealed",
       "opener": "All major Kimberly Guilfoyle scandals here",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "new_2000_charitable_tax_deduction_2026",
       "youtube_id": "YUm3qYT6e-8"
+    },
+    {
+      "title": "Should You Buy Tesla Stock Before December?",
+      "opener": "Tesla stock's December price sparks investor debate",
+      "cta": "",
+      "trend": "Tesla stock",
+      "utc": "2026-12-02T10:40:25.405538+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Should You Buy Tesla Stock Before December?",
+      "opener": "Tesla stock's December price sparks investor debate",
+      "cta": "Is buying Tesla stock before December a smart move?",
+      "trend": "Tesla stock",
+      "utc": "2026-12-02T10:49:13.004598+00:00",
+      "source": "upload.success",
+      "app_id": "tesla_stock",
+      "youtube_id": "lFJEQo4hOgA"
     }
   ]
 }
