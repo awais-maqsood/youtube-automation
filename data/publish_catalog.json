@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-02T17:31:36.609239+00:00",
+  "updated_utc": "2026-12-03T15:06:59.383853+00:00",
   "entries": [
-    {
-      "title": "Spencer Jones Update: What You Need To Know",
-      "opener": "Spencer Jones just made headlines again!",
-      "cta": "",
-      "trend": "Spencer Jones",
-      "utc": "2026-10-08T01:47:12.689028+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Spencer Jones Update: What You Need To Know",
-      "opener": "Spencer Jones just made headlines again!",
-      "cta": "Would you share this about Spencer Jones? Comment why.",
-      "trend": "Spencer Jones",
-      "utc": "2026-10-08T01:54:17.327709+00:00",
-      "source": "upload.success",
-      "app_id": "spencer_jones",
-      "youtube_id": "lhOyCZlCbys"
-    },
     {
       "title": "Sophie Cunningham’s Controversy Timeline Exposed",
       "opener": "Sophie Cunningham faced waves of backlash!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "amazon_prime",
       "youtube_id": "WPOfph1Abl0"
+    },
+    {
+      "title": "Netflix Price Increase Hits $3.3 Billion Revenue",
+      "opener": "Netflix just raised prices meaning billions more made",
+      "cta": "",
+      "trend": "Netflix price increase",
+      "utc": "2026-12-03T14:58:15.973393+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Netflix Price Increase Hits $3.3 Billion Revenue",
+      "opener": "Netflix just raised prices meaning billions more made",
+      "cta": "Should you stay with Netflix or switch to alternatives?",
+      "trend": "Netflix price increase",
+      "utc": "2026-12-03T15:06:59.382146+00:00",
+      "source": "upload.success",
+      "app_id": "netflix_price_increase",
+      "youtube_id": "O68rROwjuhc"
     }
   ]
 }
