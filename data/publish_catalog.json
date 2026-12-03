@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-03T15:06:59.383853+00:00",
+  "updated_utc": "2026-12-03T21:37:03.664121+00:00",
   "entries": [
-    {
-      "title": "Sophie Cunningham’s Controversy Timeline Exposed",
-      "opener": "Sophie Cunningham faced waves of backlash!",
-      "cta": "",
-      "trend": "Sophie Cunningham",
-      "utc": "2026-10-08T10:24:05.231034+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Sophie Cunningham’s Controversy Timeline Exposed",
-      "opener": "Sophie Cunningham faced waves of backlash!",
-      "cta": "One-line read on Sophie Cunningham — leave a comment.",
-      "trend": "Sophie Cunningham",
-      "utc": "2026-10-08T10:31:09.450308+00:00",
-      "source": "upload.success",
-      "app_id": "sophie_cunningham",
-      "youtube_id": "dRpviWBC2CI"
-    },
     {
       "title": "Ashton Jeanty Injury Shakes NFL Fans Worldwide",
       "opener": "Jeanty’s Injury Stops Fans Cold",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "netflix_price_increase",
       "youtube_id": "O68rROwjuhc"
+    },
+    {
+      "title": "How Tesla Shareholder Meeting 2024 became tonight's topic",
+      "opener": "High costs impact Tesla shareholder decisions today",
+      "cta": "",
+      "trend": "Tesla Shareholder Meeting 2024",
+      "utc": "2026-12-03T21:27:28.096465+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "How Tesla Shareholder Meeting 2024 became tonight's topic",
+      "opener": "High costs impact Tesla shareholder decisions today",
+      "cta": "Should you prepare for Tesla meeting fees now?",
+      "trend": "Tesla Shareholder Meeting 2024",
+      "utc": "2026-12-03T21:37:03.661575+00:00",
+      "source": "upload.success",
+      "app_id": "tesla_shareholder_meeting_2024",
+      "youtube_id": "7KhTSgsmehI"
     }
   ]
 }
