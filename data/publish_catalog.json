@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-04T11:08:45.247184+00:00",
+  "updated_utc": "2026-12-04T20:49:28.284347+00:00",
   "entries": [
-    {
-      "title": "How Navi Pillay Changed Global Human Rights Views",
-      "opener": "Why Navi Pillay shifted the human rights game",
-      "cta": "",
-      "trend": "Navi Pillay",
-      "utc": "2026-10-09T10:23:06.372320+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "How Navi Pillay Changed Global Human Rights Views",
-      "opener": "Why Navi Pillay shifted the human rights game",
-      "cta": "Thoughts on Navi Pillay? Drop a comment.",
-      "trend": "Navi Pillay",
-      "utc": "2026-10-09T10:30:16.023027+00:00",
-      "source": "upload.success",
-      "app_id": "navi_pillay",
-      "youtube_id": "QONnYBVzvKU"
-    },
     {
       "title": "How Al-Nassr vs Diriyah Match Shocked Fans",
       "opener": "Big twists in Al-Nassr vs Diriyah!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "apple_iphone",
       "youtube_id": "qMUImXEZJxk"
+    },
+    {
+      "title": "NVIDIA Blackwell GPU Launch Has Hidden Fees",
+      "opener": "Watch out for extra GPU upgrade costs",
+      "cta": "",
+      "trend": "NVIDIA Blackwell GPU launch",
+      "utc": "2026-12-04T20:40:43.660286+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "NVIDIA Blackwell GPU Launch Has Hidden Fees",
+      "opener": "Watch out for extra GPU upgrade costs",
+      "cta": "How will these costs affect your upgrade plans?",
+      "trend": "NVIDIA Blackwell GPU launch",
+      "utc": "2026-12-04T20:49:28.282681+00:00",
+      "source": "upload.success",
+      "app_id": "nvidia_blackwell_gpu_launch",
+      "youtube_id": "1ri7IRzI0i4"
     }
   ]
 }

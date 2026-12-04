@@ -1292,16 +1292,22 @@
       ]
     },
     "2026-12-04": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-04T11:08:45.249513+00:00",
           "title": "Apple iPhone Duo: What Productivity Costs You Face",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-04T20:49:28.286595+00:00",
+          "title": "NVIDIA Blackwell GPU Launch Has Hidden Fees",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-04T11:08:45.249541+00:00"
+  "updated_utc": "2026-12-04T20:49:28.286619+00:00"
 }
