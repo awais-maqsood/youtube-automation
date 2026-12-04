@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-03T21:37:03.664121+00:00",
+  "updated_utc": "2026-12-04T11:08:45.247184+00:00",
   "entries": [
-    {
-      "title": "Ashton Jeanty Injury Shakes NFL Fans Worldwide",
-      "opener": "Jeanty’s Injury Stops Fans Cold",
-      "cta": "",
-      "trend": "Ashton Jeanty injury",
-      "utc": "2026-10-08T22:00:21.427234+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Ashton Jeanty Injury Shakes NFL Fans Worldwide",
-      "opener": "Jeanty’s Injury Stops Fans Cold",
-      "cta": "Where do you stand on Ashton Jeanty injury? Tell me in comments.",
-      "trend": "Ashton Jeanty injury",
-      "utc": "2026-10-08T22:07:12.940056+00:00",
-      "source": "upload.success",
-      "app_id": "ashton_jeanty_injury",
-      "youtube_id": "vopqIXSCGJg"
-    },
     {
       "title": "How Navi Pillay Changed Global Human Rights Views",
       "opener": "Why Navi Pillay shifted the human rights game",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "tesla_shareholder_meeting_2024",
       "youtube_id": "7KhTSgsmehI"
+    },
+    {
+      "title": "Apple iPhone Duo: What Productivity Costs You Face",
+      "opener": "iPhone parts shortages slow productivity gains",
+      "cta": "",
+      "trend": "Apple iPhone",
+      "utc": "2026-12-04T10:59:59.316098+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Apple iPhone Duo: What Productivity Costs You Face",
+      "opener": "iPhone parts shortages slow productivity gains",
+      "cta": "How will iPhone Duo shortages affect your upgrades?",
+      "trend": "Apple iPhone",
+      "utc": "2026-12-04T11:08:45.245528+00:00",
+      "source": "upload.success",
+      "app_id": "apple_iphone",
+      "youtube_id": "qMUImXEZJxk"
     }
   ]
 }
