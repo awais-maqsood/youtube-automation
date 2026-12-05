@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-05T03:41:14.717000+00:00",
+  "updated_utc": "2026-12-05T20:28:04.245415+00:00",
   "entries": [
-    {
-      "title": "The quiet angle on Kaytron Allen",
-      "opener": "Inside Kaytron Allen’s drama timeline",
-      "cta": "",
-      "trend": "Kaytron Allen",
-      "utc": "2026-10-09T21:36:19.439266+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "The quiet angle on Kaytron Allen",
-      "opener": "Inside Kaytron Allen’s drama timeline",
-      "cta": "Hot take on Kaytron Allen? Write it in the comments.",
-      "trend": "Kaytron Allen",
-      "utc": "2026-10-09T21:43:08.728852+00:00",
-      "source": "upload.success",
-      "app_id": "kaytron_allen",
-      "youtube_id": "X56EpVXXyrk"
-    },
     {
       "title": "How Does Gabriel Jesus Boost Productivity ROI?",
       "opener": "Can Gabriel Jesus improve your work efficiency?",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "openai_chatgpt",
       "youtube_id": "GyIMzSpdIJ4"
+    },
+    {
+      "title": "Watch This: Claude AI Anthropic Pricing Compared",
+      "opener": "See how Claude AI pricing stacks up now",
+      "cta": "",
+      "trend": "Claude AI Anthropic pricing",
+      "utc": "2026-12-05T20:18:35.653272+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Watch This: Claude AI Anthropic Pricing Compared",
+      "opener": "See how Claude AI pricing stacks up now",
+      "cta": "Anthropic unveiled Claude AI pricing details for 2026. This affects developers and businesses using AI tools. Competitors and alternatives also adjust their pricing plans. Pricing changes impact your AI tool expenses directly. Choosing the right plan saves money and boosts output. Understanding cost differences avoids expensive beginner mistakes.",
+      "trend": "Claude AI Anthropic pricing",
+      "utc": "2026-12-05T20:28:04.242883+00:00",
+      "source": "upload.success",
+      "app_id": "claude_ai_anthropic_pricing",
+      "youtube_id": "e54U3thugO0"
     }
   ]
 }
