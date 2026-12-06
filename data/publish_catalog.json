@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-06T03:18:07.352606+00:00",
+  "updated_utc": "2026-12-06T20:28:59.819991+00:00",
   "entries": [
-    {
-      "title": "What’s New with Cam Coleman Today?",
-      "opener": "Cam Coleman just made waves!",
-      "cta": "",
-      "trend": "Cam Coleman",
-      "utc": "2026-10-10T20:33:09.047558+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "What’s New with Cam Coleman Today?",
-      "opener": "Cam Coleman just made waves!",
-      "cta": "What is your take on Cam Coleman? Comment below.",
-      "trend": "Cam Coleman",
-      "utc": "2026-10-10T20:39:36.638309+00:00",
-      "source": "upload.success",
-      "app_id": "cam_coleman",
-      "youtube_id": "AKQQ-zCqmOk"
-    },
     {
       "title": "Amanda Seyfried Isn’t Who You Think She Is",
       "opener": "Amanda Seyfried’s image just shifted",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "apple_intelligence",
       "youtube_id": "uQjHV6pE7Z8"
+    },
+    {
+      "title": "Are Google Gemini Android Features Costing You More?",
+      "opener": "Hidden expenses in new Google Android perks",
+      "cta": "",
+      "trend": "Google Gemini Android features",
+      "utc": "2026-12-06T20:19:39.050163+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Are Google Gemini Android Features Costing You More?",
+      "opener": "Hidden expenses in new Google Android perks",
+      "cta": "How will Google Gemini features impact your phone costs?",
+      "trend": "Google Gemini Android features",
+      "utc": "2026-12-06T20:28:59.817926+00:00",
+      "source": "upload.success",
+      "app_id": "google_gemini_android_features",
+      "youtube_id": "sT3gOZ_KWZc"
     }
   ]
 }
