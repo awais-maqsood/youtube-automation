@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-06T20:28:59.819991+00:00",
+  "updated_utc": "2026-12-07T03:26:39.089836+00:00",
   "entries": [
-    {
-      "title": "Amanda Seyfried Isn’t Who You Think She Is",
-      "opener": "Amanda Seyfried’s image just shifted",
-      "cta": "",
-      "trend": "Amanda Seyfried",
-      "utc": "2026-10-11T00:50:13.401502+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Amanda Seyfried Isn’t Who You Think She Is",
-      "opener": "Amanda Seyfried’s image just shifted",
-      "cta": "Did Amanda Seyfried surprise you? Comment below.",
-      "trend": "Amanda Seyfried",
-      "utc": "2026-10-11T00:57:00.909919+00:00",
-      "source": "upload.success",
-      "app_id": "amanda_seyfried",
-      "youtube_id": "hClhac-96Mw"
-    },
     {
       "title": "Why Did Netflix Squid Game Go Viral Worldwide?",
       "opener": "This Netflix show changed global TV forever",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_gemini_android_features",
       "youtube_id": "sT3gOZ_KWZc"
+    },
+    {
+      "title": "NVIDIA Stock Drop Signals Key Money Move",
+      "opener": "NVIDIA shares fell sharply, changing investment risks.",
+      "cta": "",
+      "trend": "NVIDIA stock",
+      "utc": "2026-12-07T03:17:28.274237+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "NVIDIA Stock Drop Signals Key Money Move",
+      "opener": "NVIDIA shares fell sharply, changing investment risks.",
+      "cta": "Should you adjust your portfolio considering NVIDIA's risks?",
+      "trend": "NVIDIA stock",
+      "utc": "2026-12-07T03:26:39.087786+00:00",
+      "source": "upload.success",
+      "app_id": "nvidia_stock",
+      "youtube_id": "bJIrNdVZTAc"
     }
   ]
 }

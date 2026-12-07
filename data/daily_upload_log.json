@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-10-05": {
-      "count": 2,
-      "events": [
-        {
-          "utc": "2026-10-05T00:51:45.107241+00:00",
-          "title": "Charlotte Flair's Fiercest Facts You Didn't Know",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-05T23:14:58.102357+00:00",
-          "title": "Knicks vs 76ers Viral Moment Shocks Fans",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-06": {
       "count": 2,
       "events": [
@@ -1295,7 +1278,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-07": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-07T03:26:39.092421+00:00",
+          "title": "NVIDIA Stock Drop Signals Key Money Move",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-06T20:28:59.822576+00:00"
+  "updated_utc": "2026-12-07T03:26:39.092452+00:00"
 }
