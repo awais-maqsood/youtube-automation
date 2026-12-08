@@ -1274,7 +1274,7 @@
       ]
     },
     "2026-12-08": {
-      "count": 2,
+      "count": 3,
       "events": [
         {
           "utc": "2026-12-08T01:57:32.094913+00:00",
@@ -1287,9 +1287,15 @@
           "title": "How Windows 11 Update Boot Loop Risks Affect Your PC",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-08T23:36:55.382583+00:00",
+          "title": "Amazon AWS Price Change Affects ROI and Productivity",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-08T07:41:15.497653+00:00"
+  "updated_utc": "2026-12-08T23:36:55.382614+00:00"
 }
