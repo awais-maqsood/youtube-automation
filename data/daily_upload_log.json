@@ -1274,16 +1274,22 @@
       ]
     },
     "2026-12-08": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-08T01:57:32.094913+00:00",
           "title": "Anthropic Claude On-Premises: What Beginners Miss?",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-08T07:41:15.497622+00:00",
+          "title": "How Windows 11 Update Boot Loop Risks Affect Your PC",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-08T01:57:32.094953+00:00"
+  "updated_utc": "2026-12-08T07:41:15.497653+00:00"
 }
