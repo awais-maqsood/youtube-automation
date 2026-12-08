@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-10-06": {
-      "count": 2,
-      "events": [
-        {
-          "utc": "2026-10-06T18:25:05.999408+00:00",
-          "title": "Croatia vs Spain: Why Spain Was Outplayed",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-06T21:42:36.835432+00:00",
-          "title": "Colombia vs Peru Controversy Timeline Explained",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-07": {
       "count": 4,
       "events": [
@@ -1289,7 +1272,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-08": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-08T01:57:32.094913+00:00",
+          "title": "Anthropic Claude On-Premises: What Beginners Miss?",
+          "slot": "morning",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-07T03:26:39.092452+00:00"
+  "updated_utc": "2026-12-08T01:57:32.094953+00:00"
 }

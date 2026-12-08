@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-07T03:26:39.089836+00:00",
+  "updated_utc": "2026-12-08T01:57:32.091813+00:00",
   "entries": [
-    {
-      "title": "Why Did Netflix Squid Game Go Viral Worldwide?",
-      "opener": "This Netflix show changed global TV forever",
-      "cta": "",
-      "trend": "Netflix Squid Game",
-      "utc": "2026-10-11T09:54:31.671444+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Why Did Netflix Squid Game Go Viral Worldwide?",
-      "opener": "This Netflix show changed global TV forever",
-      "cta": "What is your take on Netflix Squid Game? Comment below.",
-      "trend": "Netflix Squid Game",
-      "utc": "2026-10-11T10:01:13.782297+00:00",
-      "source": "upload.success",
-      "app_id": "netflix_squid_game",
-      "youtube_id": "HE00lHT5ClY"
-    },
     {
       "title": "What Are India vs West Indies Match Hidden Fees?",
       "opener": "Unseen costs in cricket live streaming!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "nvidia_stock",
       "youtube_id": "bJIrNdVZTAc"
+    },
+    {
+      "title": "Anthropic Claude On-Premises: What Beginners Miss?",
+      "opener": "Deploying Claude locally brings new hidden challenges",
+      "cta": "",
+      "trend": "Anthropic Claude",
+      "utc": "2026-12-08T01:47:59.210077+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Anthropic Claude On-Premises: What Beginners Miss?",
+      "opener": "Deploying Claude locally brings new hidden challenges",
+      "cta": "Are you ready for Anthropic Claude's on-premises setup?",
+      "trend": "Anthropic Claude",
+      "utc": "2026-12-08T01:57:32.089327+00:00",
+      "source": "upload.success",
+      "app_id": "anthropic_claude",
+      "youtube_id": "BeiMnK9wUDY"
     }
   ]
 }
