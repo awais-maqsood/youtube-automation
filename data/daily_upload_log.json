@@ -1,34 +1,5 @@
 {
   "days": {
-    "2026-10-07": {
-      "count": 4,
-      "events": [
-        {
-          "utc": "2026-10-07T01:31:05.156685+00:00",
-          "title": "Derek Jeter Wasn\u2019t Always Baseball\u2019s MVP",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-07T10:15:50.597644+00:00",
-          "title": "Watch This: United States Midterm Election Facts",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-07T19:24:23.792705+00:00",
-          "title": "How Travis Kelce's Birthday Fueled Chiefs Win (Travis Kelce...",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-07T22:03:32.670861+00:00",
-          "title": "Kimberly Guilfoyle Controversies Timeline Revealed",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-08": {
       "count": 3,
       "events": [
@@ -1295,7 +1266,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-09": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-09T06:44:39.081832+00:00",
+          "title": "Watch Microsoft Copilot vs AWS Quick Comparison",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-08T23:36:55.382614+00:00"
+  "updated_utc": "2026-12-09T06:44:39.081855+00:00"
 }

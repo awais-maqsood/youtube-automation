@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-08T23:36:55.380051+00:00",
+  "updated_utc": "2026-12-09T06:44:39.079619+00:00",
   "entries": [
-    {
-      "title": "How GTA 6 Lucia Leak Changes Game Expectations",
-      "opener": "Big insights from GTA 6 leak revealed",
-      "cta": "",
-      "trend": "GTA 6 Lucia Leak",
-      "utc": "2026-10-12T21:13:08.333301+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "How GTA 6 Lucia Leak Changes Game Expectations",
-      "opener": "Big insights from GTA 6 leak revealed",
-      "cta": "What is your take on GTA 6 Lucia Leak? Comment below.",
-      "trend": "GTA 6 Lucia Leak",
-      "utc": "2026-10-12T21:20:23.513596+00:00",
-      "source": "upload.success",
-      "app_id": "gta_6_lucia_leak",
-      "youtube_id": "N9nPQG8euck"
-    },
     {
       "title": "Tobey Maguire Ice Spice Link Isn’t Real",
       "opener": "No, Tobey Maguire and Ice Spice aren’t dating",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "amazon_aws_price_change",
       "youtube_id": "znmkO2FvJ9o"
+    },
+    {
+      "title": "Watch Microsoft Copilot vs AWS Quick Comparison",
+      "opener": "Microsoft and AWS battle to streamline AI tools",
+      "cta": "",
+      "trend": "Microsoft Copilot",
+      "utc": "2026-12-09T06:35:51.234424+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Watch Microsoft Copilot vs AWS Quick Comparison",
+      "opener": "Microsoft and AWS battle to streamline AI tools",
+      "cta": "Which AI assistant fits your business needs best?",
+      "trend": "Microsoft Copilot",
+      "utc": "2026-12-09T06:44:39.077905+00:00",
+      "source": "upload.success",
+      "app_id": "microsoft_copilot",
+      "youtube_id": "YSXx6fGnPvM"
     }
   ]
 }
