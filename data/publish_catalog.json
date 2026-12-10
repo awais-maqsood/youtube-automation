@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-10T03:00:08.910542+00:00",
+  "updated_utc": "2026-12-10T10:27:36.366906+00:00",
   "entries": [
-    {
-      "title": "Cardi B Drops New Music Update Today",
-      "opener": "Cardi B just made a huge announcement",
-      "cta": "",
-      "trend": "Cardi B",
-      "utc": "2026-10-13T19:11:55.519887+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Cardi B Drops New Music Update Today",
-      "opener": "Cardi B just made a huge announcement",
-      "cta": "Did Cardi B surprise you? Comment below.",
-      "trend": "Cardi B",
-      "utc": "2026-10-13T19:19:06.926575+00:00",
-      "source": "upload.success",
-      "app_id": "cardi_b",
-      "youtube_id": "kpQzi2FY6Es"
-    },
     {
       "title": "Why Lioness Season 3 Surprises Everyone",
       "opener": "Lioness Season 3 Just Flipped The Game",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "microsoft_security_vulnerability",
       "youtube_id": "lx9z4FQSai4"
+    },
+    {
+      "title": "Samsung Galaxy AI Beats Alternatives in Utility",
+      "opener": "Why Galaxy AI leads utility tools now",
+      "cta": "",
+      "trend": "Samsung Galaxy AI",
+      "utc": "2026-12-10T10:18:21.249248+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Samsung Galaxy AI Beats Alternatives in Utility",
+      "opener": "Why Galaxy AI leads utility tools now",
+      "cta": "Is Samsung Galaxy AI worth the switch today?",
+      "trend": "Samsung Galaxy AI",
+      "utc": "2026-12-10T10:27:36.364812+00:00",
+      "source": "upload.success",
+      "app_id": "samsung_galaxy_ai",
+      "youtube_id": "xz7frJgEFhc"
     }
   ]
 }

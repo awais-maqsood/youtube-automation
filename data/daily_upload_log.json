@@ -1256,16 +1256,22 @@
       ]
     },
     "2026-12-10": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-10T03:00:08.913166+00:00",
           "title": "Why Microsoft Security Vulnerability Demands Your Attention",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-10T10:27:36.369602+00:00",
+          "title": "Samsung Galaxy AI Beats Alternatives in Utility",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-10T03:00:08.913205+00:00"
+  "updated_utc": "2026-12-10T10:27:36.369642+00:00"
 }
