@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-10-08": {
-      "count": 3,
-      "events": [
-        {
-          "utc": "2026-10-08T01:54:17.331085+00:00",
-          "title": "Spencer Jones Update: What You Need To Know",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-08T10:31:09.453911+00:00",
-          "title": "Sophie Cunningham\u2019s Controversy Timeline Exposed",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-08T22:07:12.942502+00:00",
-          "title": "Ashton Jeanty Injury Shakes NFL Fans Worldwide",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-09": {
       "count": 3,
       "events": [
@@ -1277,7 +1254,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-10": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-10T03:00:08.913166+00:00",
+          "title": "Why Microsoft Security Vulnerability Demands Your Attention",
+          "slot": "morning",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-09T06:44:39.081855+00:00"
+  "updated_utc": "2026-12-10T03:00:08.913205+00:00"
 }
