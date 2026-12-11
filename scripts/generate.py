@@ -385,7 +385,7 @@ def build_youtube_description(topic: dict) -> str:
         topic_tag = _topic_hashtag(trend)
         if topic_tag:
             tags.append(topic_tag)
-        tags += ["#TechNews", "#PersonalFinance"]
+        tags += ["#TechTips", "#AppSafety"]
         blocks += ["", " ".join(tags)]
         return "\n".join(blocks)
 
@@ -1814,7 +1814,7 @@ def act_data_flood(topic):
     p0 = tuple(palette[0])
     labels = ["MATCH UPDATE", "QUICK CONTEXT", "WHAT'S GOING ON", "THE SETUP"]
     if (topic.get("niche") or "") == "high_cpm":
-        labels = ["MONEY ANGLE", "TOOL BREAKDOWN", "COST CHECK", "QUICK CONTEXT"]
+        labels = ["WHAT HAPPENED", "QUICK CONTEXT", "THE DETAILS", "WHO IS AFFECTED"]
     chrome = labels[_topic_style_index(topic, len(labels))]
     reveal_every = max(12, n // 4)
 
@@ -1853,7 +1853,7 @@ def act_question(topic):
     p1 = tuple(topic["palette"][1])
     labels = ["TOURNAMENT STAKES", "WHY IT MATTERS", "THE PRESSURE", "FAN DEBATE"]
     if (topic.get("niche") or "") == "high_cpm":
-        labels = ["WHY IT MATTERS", "COST IMPACT", "RISK CHECK", "SMART MOVE"]
+        labels = ["WHAT TO CHECK", "RISK CHECK", "WHAT TO DO", "THE FIX"]
     chrome = labels[_topic_style_index(topic, len(labels))]
     reveal_every = max(14, n // 4)
 
@@ -2011,7 +2011,7 @@ def act_epilogue(topic):
             )
         if i >= appear[-1] + max(6, n // 12):
             cta = (
-                "TECH + MONEY, EVERY DAY"
+                "TECH CHECKS, EVERY DAY"
                 if (topic.get("niche") or "") == "high_cpm"
                 else "COMMENT YOUR PICK"
             )

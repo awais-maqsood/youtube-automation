@@ -2,7 +2,7 @@ name: Auto Generate And Upload
 
 on:
   schedule:
-    # BlinkViral: 2 Shorts/day, tech / AI / finance only (UTC).
+    # BlinkViral: 2 Shorts/day, consumer-tech search-intent verdicts (UTC).
     # 12:05 UTC = US morning, 22:05 UTC = US early evening.
     - cron: "5 12 * * *"
     - cron: "5 22 * * *"
@@ -91,9 +91,9 @@ jobs:
           TREND_GEO: ${{ vars.TREND_GEO }}
           NER_MIN_CONFIDENCE: ${{ vars.NER_MIN_CONFIDENCE }}
           DEMAND_MIN_SCORE: ${{ vars.DEMAND_MIN_SCORE }}
-          # Long enough to deliver a real takeaway; length follows script word count.
-          SHORTS_DURATION_MIN: "25"
-          SHORTS_DURATION_MAX: "45"
+          # Short verdict format: the channel's 40s+ slideshows were not watched.
+          SHORTS_DURATION_MIN: "15"
+          SHORTS_DURATION_MAX: "25"
           SIMILARITY_TITLE_MAX: ${{ vars.SIMILARITY_TITLE_MAX }}
           SIMILARITY_OPENER_MAX: ${{ vars.SIMILARITY_OPENER_MAX }}
           SIMILARITY_CTA_MAX: ${{ vars.SIMILARITY_CTA_MAX }}

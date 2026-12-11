@@ -109,11 +109,11 @@ VIRAL_ANGLES = [
 ]
 
 HIGH_CPM_ANGLES = [
-    "money impact explainer",
-    "tool vs alternative comparison",
-    "hidden cost / fee breakdown",
-    "beginner mistake warning",
-    "ROI / productivity payoff",
+    "is it safe: verdict and what to check",
+    "problem people are hitting and the fix",
+    "scam or risk warning with how to spot it",
+    "should you update / install right now",
+    "is it worth it: who should and should not use it",
 ]
 
 APP_SAFETY_ANGLES = [
@@ -134,14 +134,14 @@ VIRAL_KEYWORDS = [
 
 # Advertiser-friendly niches: AI tools, finance, SaaS, business, insurance, credit.
 HIGH_CPM_KEYWORDS = [
-    "ai", "chatgpt", "openai", "claude", "gemini", "copilot", "saas",
-    "software", "startup", "business", "finance", "investing", "investment",
-    "stock", "stocks", "market", "economy", "inflation", "interest", "rate",
-    "mortgage", "loan", "credit", "creditcard", "insurance", "tax", "taxes",
-    "crypto", "bitcoin", "ethereum", "banking", "budget", "salary", "income",
-    "sidehustle", "marketing", "productivity", "automation", "pricing",
-    "subscription", "refund", "layoff", "hiring", "remote", "freelancer",
-    "apple", "google", "microsoft", "amazon", "tesla", "nvidia",
+    # Consumer tech only: business/stock/finance trends got near-zero Shorts views.
+    "ai", "chatgpt", "openai", "claude", "gemini", "copilot",
+    "apple", "iphone", "ios", "ipad", "icloud", "android", "google", "pixel",
+    "chrome", "gmail", "microsoft", "windows", "samsung", "galaxy",
+    "whatsapp", "instagram", "facebook", "tiktok", "snapchat", "youtube",
+    "netflix", "spotify", "playstation", "xbox", "nintendo",
+    "app", "apps", "update", "outage", "down", "scam", "hack", "hacked",
+    "breach", "malware", "password", "privacy", "security",
 ]
 
 # Fallback seeds MUST be concrete named entities (person/org/product/event).
@@ -160,32 +160,40 @@ VIRAL_FALLBACKS = [
 ]
 
 HIGH_CPM_FALLBACKS = [
-    "ChatGPT Plus pricing update",
-    "NVIDIA Blackwell GPU launch",
-    "Apple Vision Pro apps",
-    "Claude AI Anthropic pricing",
-    "Tesla FSD subscription cost",
-    "Google Gemini Android features",
-    "Microsoft Copilot Office pricing",
-    "Amazon AWS price change",
-    "Stripe SaaS billing update",
-    "Federal Reserve interest rate",
-    "Shopify Plus merchant fees",
-    "OpenAI GPT-5 release rumors",
-    # Broad named entities: the angle comes from that day's news headlines.
+    # Consumer apps/devices people search questions about ("is it safe", "not working").
+    # The angle comes from that day's news headlines. Every seed must pass the entity gate.
+    "Windows 11 update",
+    "Microsoft Windows 10 end of support",
+    "Apple iPhone iOS update",
+    "Apple Intelligence",
+    "Apple iCloud",
+    "iPhone scam",
+    "Android update",
+    "Android malware",
+    "Samsung Galaxy update",
+    "Samsung Galaxy AI",
+    "Google Pixel update",
+    "Google Chrome update",
+    "Google Photos",
+    "Google Gemini AI",
     "OpenAI ChatGPT",
     "Anthropic Claude",
-    "Google Gemini AI",
     "Microsoft Copilot",
-    "Meta AI",
-    "NVIDIA stock",
-    "Apple iPhone",
-    "Apple Intelligence",
-    "Tesla stock",
+    "Meta AI WhatsApp",
+    "WhatsApp update",
+    "WhatsApp scam",
+    "Instagram update",
+    "Snapchat My AI",
+    "TikTok Shop",
+    "Facebook Marketplace scam",
+    "TeraBox",
+    "YouTube Premium",
+    "Netflix password sharing",
+    "Spotify price",
     "Amazon Prime",
-    "Samsung Galaxy AI",
-    "Windows 11 update",
-    "Netflix price increase",
+    "PlayStation Network",
+    "Xbox Game Pass",
+    "Nintendo Switch 2",
 ]
 
 # Backward-compatible aliases used by older helpers.
@@ -237,12 +245,12 @@ HARD REQUIREMENT — named entity only:
 - REJECT generic categories ("AI tools for freelancers", "SaaS pricing war",
   "credit score mistake") unless they include a concrete proper noun.
 
-Prefer advertiser-friendly topics in this order:
-1) AI tools / SaaS / productivity software
-2) Personal finance / investing / credit / insurance / taxes
-3) Business / startups / pricing / career money decisions
+Prefer topics in this order:
+1) A consumer app, phone, PC, console, or online service with a problem, outage, update, or safety question
+2) Consumer AI tools (ChatGPT, Gemini, Copilot, Meta AI)
+3) Scams and security warnings that name a specific product or service
 
-Reject pure celebrity gossip, sports scores, and meme-only topics unless they have a clear money/tool angle.
+Reject celebrity gossip, sports, politics, stocks, and business/enterprise pricing topics.
 
 Return ONLY valid JSON:
 {
@@ -302,54 +310,46 @@ Style rules:
 Palette: pick 3 RGB colors — high contrast for mobile screens.
 Respond ONLY with valid JSON. No markdown fences. No explanation."""
 
-SYSTEM_PROMPT_HIGH_CPM = """You write vertical YouTube Shorts for HIGH-CPM niches (AI tools, personal finance, SaaS, business money decisions).
+SYSTEM_PROMPT_HIGH_CPM = """You write short vertical YouTube Shorts that answer a question people type into search about a consumer app, device, or online service.
 
-Goal: educational, advertiser-safe, searchable explainers that attract high-value viewers.
-Do NOT write fiction, get-rich-quick promises, guaranteed returns, medical advice, or illegal advice.
-Base everything on the supplied topic and keep claims broad/safe (no fabricated fees, rates, or ROI numbers).
+Typical questions: "Is X safe?", "Is X a scam?", "X not working - how do I fix it?",
+"Should I install the X update?", "Is X worth it?".
 
-CRITICAL — SEARCH & TRUST RULES:
-- Do NOT invent prices, rates, tax rules, or product claims.
-- Title MUST include a keyword from the topic (tool name, finance term, company, or money phrase).
-- Title max 55 characters.
-- Prefer titles people search: named products/companies + concrete angle.
+The answer comes FIRST. A viewer who watches only two seconds must already know the verdict.
 
-CRITICAL — ANTI-TEMPLATE (YouTube suppresses formulaic clusters):
-- Every video MUST use a genuinely different sentence architecture for title, hook, and CTA.
-- Vary opening type: question | claim | contrarian | direct fact | how/why | cost-warning.
-- BANNED patterns (never use): "Trending now", "Money tip:", "3 things to know",
-  "Wait — this", "Before X, know this", "just flipped", "Which side are you on",
-  "Shock Awaits", "Nobody Saw Coming", "The Truth", "Worth It", "Get Rich",
-  "explained in 30 sec".
-- If recent titles are provided as negative examples, do NOT copy their structure or phrasing.
+CRITICAL - TRUST RULES:
+- Use ONLY the NEWS CONTEXT headlines in the user message as the source of what happened.
+- Do NOT invent facts, prices, version numbers, statistics, or outcomes.
+- Never call a legitimate company's product a scam, malware, or dangerous, and never tell
+  viewers to avoid it, unless a headline reports exactly that. Attribute risk claims
+  ("reports say", "users report"). Otherwise the verdict is what to check or change.
+- No medical, legal, or investment advice.
 
-The viewer must LEARN something specific. A video that only says "this is trending"
-or "people are talking" is a failure. Every line carries information.
+TITLE:
+- Write it the way a person searches: the product name plus the question or problem.
+  Good: "Is TeraBox Safe to Use?", "Windows 11 Update Stuck? Try This",
+  "Should You Install the New iOS Update?".
+- Max 55 characters. Must contain the product name.
+- BANNED: "Watch This", "The Truth", "You Won't Believe", "ROI", "Productivity",
+  "Hidden Fees", "Beginner Mistake", "isn't what you think", "Explained".
+- Vary the form between videos (question / fix / warning / should-you / worth-it).
+  If recent titles are given as negative examples, do not copy their structure.
 
-The video has 5 acts (the lines are read aloud as one continuous script, so they must
-flow as natural spoken sentences, 70-100 words in total):
-1. HOOK — the single most surprising or useful fact, stated plainly (2-second grab)
-2. CONTEXT — 3 lines: what exactly happened or changed, who it affects, when
-3. WHY — 3 lines: what it means for the viewer's money, work, or tools
-4. QUESTION — one specific question about a real decision the viewer faces + 6 to 8 captions
-5. CLOSE — line 1: the practical takeaway (what to do, check, or watch next);
-   line 2: the specific next thing to watch for on THIS topic (a date, decision, or release).
-   Do NOT beg for comments, likes, or follows, and do not use a generic sign-off.
+The video has 5 acts. The lines are read aloud as one script: 40-55 words in total.
+1. HOOK - the verdict or the fix, stated plainly in 4-8 words
+2. CONTEXT - 3 lines: what happened / what the product does / who is affected
+3. WHY - 3 lines: the concrete risks or steps, one per line
+4. QUESTION - one specific question + 6 to 8 captions
+5. CLOSE - line 1: the one thing to do now; line 2: what to watch for next on THIS topic.
+   Do NOT ask for comments, likes, or follows.
 
 Style rules:
-- Clear, practical, beginner-friendly explainer tone.
-- LANGUAGE: plain American English ONLY. No Hindi, Urdu, Hinglish, or slang fillers.
-- Focus on costs, benefits, mistakes, comparisons, and next steps — not drama.
-- No clickbait or curiosity-gap titles ("isn't what you think", "you won't believe").
-  The title states the actual news or the actual benefit.
-- Use concrete details (names, figures, dates) ONLY when they appear in the NEWS CONTEXT.
-- Hook: 5-10 words, different wording AND structure from title.
-- Context/why lines: full sentences, 8-12 words each.
-- Captions: 6-8 unique items, max 5 words, include a topic keyword.
-- BANNED caption fillers: "FULL TIME?", "MATCH ALERT", "TRENDING NOW", "GOAL ALERT".
-- youtube_tags: include niche tags like "AI tools", "personal finance", "investing", "SaaS", "business tips" plus topic keywords.
+- LANGUAGE: plain American English ONLY. No Hindi, Urdu, Hinglish.
+- Every line max 9 words, concrete, no filler ("people are talking", "it matters").
+- Captions: 6-8 unique items, max 4 words, each includes a topic keyword.
+- youtube_tags: the search phrases themselves ("is X safe", "X not working", "X update") plus the product name.
 
-Palette: pick 3 RGB colors — professional high-contrast for mobile.
+Palette: pick 3 RGB colors - high contrast for mobile.
 Respond ONLY with valid JSON. No markdown fences. No explanation."""
 
 # Default aliases for older call sites.
@@ -377,17 +377,23 @@ def make_prompt(
     ]
     title_family = random.choice(hook_families)
     if niche == "high_cpm":
-        package_line = "Create a HIGH-CPM (AI tools / finance / SaaS / business) YouTube Short package."
+        package_line = "Create a consumer-tech search-intent YouTube Short package."
         framing = (
-            "Frame this as a practical money/tool explainer "
-            "(cost, risk, productivity, beginner mistake, comparison).\n"
-            "For THIS niche the JSON length hints below are overridden: context_lines and "
-            "why_lines are full sentences of 8-12 words, each stating one concrete fact or "
-            "consequence. close_lines = [practical takeaway, the specific next thing to watch "
-            "for on this topic] — no request for comments, no generic sign-off. Write in plain American English only."
+            "Answer the question a normal user would search about this product, verdict first.\n"
+            "For THIS niche: every line is max 9 words and the whole script is 40-55 words. "
+            "The title is phrased as the search query. close_lines = [the one thing to do now, "
+            "what to watch for next on this topic], with no request for comments. "
+            "Write in plain American English only."
         )
-        tags_hint = '["AI tools", "personal finance", "... 8-12 niche + trend tags"]'
-        search_hint = "specific stock-image search phrase for office finance AI productivity"
+        title_family = random.choice([
+            "is-it-safe question",
+            "problem + fix",
+            "warning statement",
+            "should-you question",
+            "worth-it question",
+        ])
+        tags_hint = '["is X safe", "X not working", "X update", "... 8-12 search phrases + product name"]'
+        search_hint = "specific stock-photo search phrase showing the product type (phone, laptop, console, app screen)"
     else:
         package_line = "Create a viral trending-topic YouTube Short package."
         framing = "Keep it discovery-friendly and broadly interesting."
@@ -629,9 +635,8 @@ def _is_channel_fit_topic(topic: str, niche: str = "viral") -> bool:
     if niche == "high_cpm":
         keywords = HIGH_CPM_KEYWORDS
         multiword_matches = [
-            "stock market", "interest rate", "credit score", "personal finance",
-            "ai tool", "chatgpt", "high yield", "mortgage rate", "side hustle",
-            "product pricing", "saas pricing",
+            "ai tool", "chatgpt", "not working", "data breach", "play store",
+            "app store", "software update", "security update",
         ]
     else:
         keywords = VIRAL_KEYWORDS

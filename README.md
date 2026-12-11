@@ -9,8 +9,8 @@ The GitHub Actions workflow `.github/workflows/pipeline.yml` runs automatically 
 - `12:05` UTC -> `morning`
 - `22:05` UTC -> `evening`
 
-Every slot produces an English **tech / AI / finance** explainer (25-45s), grounded in
-real news headlines for the chosen topic. Set the repo variable `CHANNEL_NICHE=viral`
+Every slot produces a short English **consumer-tech** Short (15-25s) that answers a
+search question ("Is X safe?", "X not working?"), grounded in real news headlines. Set the repo variable `CHANNEL_NICHE=viral`
 to go back to mixed trending topics.
 
 GitHub often starts scheduled runs late; the slot is taken from the cron entry that
