@@ -1250,16 +1250,22 @@
       ]
     },
     "2026-12-11": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-11T05:53:48.034109+00:00",
           "title": "The underrated read on Apple Vision Pro apps",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-11T11:38:00.151351+00:00",
+          "title": "Meta AI Advances Boost Brain Research Tools",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-11T05:53:48.034140+00:00"
+  "updated_utc": "2026-12-11T11:38:00.151380+00:00"
 }
