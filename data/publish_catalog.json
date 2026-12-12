@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-12T05:51:18.305400+00:00",
+  "updated_utc": "2026-12-12T11:54:52.846876+00:00",
   "entries": [
-    {
-      "title": "Miami Heat's Viral Play Has Everyone Talking",
-      "opener": "This Miami Heat move blew up instantly",
-      "cta": "",
-      "trend": "Miami Heat",
-      "utc": "2026-10-15T00:26:09.074107+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Miami Heat's Viral Play Has Everyone Talking",
-      "opener": "This Miami Heat move blew up instantly",
-      "cta": "Thoughts on Miami Heat? Drop a comment.",
-      "trend": "Miami Heat",
-      "utc": "2026-10-15T00:32:30.256639+00:00",
-      "source": "upload.success",
-      "app_id": "miami_heat",
-      "youtube_id": "4lprRKB0df8"
-    },
     {
       "title": "Union Saint-Gilloise vs Real Sociedad: What Shifted?",
       "opener": "How did the game dynamic completely shift?",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_pixel_update",
       "youtube_id": "2JIRZg5uoxU"
+    },
+    {
+      "title": "Facebook Marketplace Scam Risk? How to Stay Safe",
+      "opener": "Avoid scams on Facebook Marketplace today",
+      "cta": "",
+      "trend": "Facebook Marketplace scam",
+      "utc": "2026-12-12T11:48:17.171422+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Facebook Marketplace Scam Risk? How to Stay Safe",
+      "opener": "Avoid scams on Facebook Marketplace today",
+      "cta": "Should you update Facebook app for safer Marketplace?",
+      "trend": "Facebook Marketplace scam",
+      "utc": "2026-12-12T11:54:52.845497+00:00",
+      "source": "upload.success",
+      "app_id": "facebook_marketplace",
+      "youtube_id": "SjeM-hfSARQ"
     }
   ]
 }

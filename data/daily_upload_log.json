@@ -1250,16 +1250,22 @@
       ]
     },
     "2026-12-12": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-12T05:51:18.308003+00:00",
           "title": "Google Pixel update \u2014 the part everyone skips",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-12T11:54:52.848651+00:00",
+          "title": "Facebook Marketplace Scam Risk? How to Stay Safe",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-12T05:51:18.308034+00:00"
+  "updated_utc": "2026-12-12T11:54:52.848673+00:00"
 }
