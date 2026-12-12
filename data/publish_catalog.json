@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-11T11:38:00.149401+00:00",
+  "updated_utc": "2026-12-12T05:51:18.305400+00:00",
   "entries": [
-    {
-      "title": "Don’t Overlook These PlayStation Plus October Games (PlayStation...",
-      "opener": "So… what's actually up with PlayStation Plus October Game Catalog?",
-      "cta": "",
-      "trend": "PlayStation Plus October Game Catalog",
-      "utc": "2026-10-14T17:01:30.701021+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Don’t Overlook These PlayStation Plus October Games (PlayStation...",
-      "opener": "So… what's actually up with PlayStation Plus October Game Catalog?",
-      "cta": "One-line read on PlayStation Plus October Game Catalog — leave a comment.",
-      "trend": "PlayStation Plus October Game Catalog",
-      "utc": "2026-10-14T17:08:02.636844+00:00",
-      "source": "upload.success",
-      "app_id": "playstation_plus_october_game_catalog",
-      "youtube_id": "wTHofjbVh_M"
-    },
     {
       "title": "Miami Heat's Viral Play Has Everyone Talking",
       "opener": "This Miami Heat move blew up instantly",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "meta_ai",
       "youtube_id": "6NGHvNhbBN8"
+    },
+    {
+      "title": "Google Pixel update — the part everyone skips",
+      "opener": "Final updates mean limited future support",
+      "cta": "",
+      "trend": "Google Pixel update",
+      "utc": "2026-12-12T05:44:02.740100+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Google Pixel update — the part everyone skips",
+      "opener": "Final updates mean limited future support",
+      "cta": "Should you update your Pixel 6 now?",
+      "trend": "Google Pixel update",
+      "utc": "2026-12-12T05:51:18.303310+00:00",
+      "source": "upload.success",
+      "app_id": "google_pixel_update",
+      "youtube_id": "2JIRZg5uoxU"
     }
   ]
 }
