@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-10-11": {
-      "count": 3,
-      "events": [
-        {
-          "utc": "2026-10-11T00:57:00.912538+00:00",
-          "title": "Amanda Seyfried Isn\u2019t Who You Think She Is",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-11T10:01:13.784927+00:00",
-          "title": "Why Did Netflix Squid Game Go Viral Worldwide?",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-11T17:46:40.031611+00:00",
-          "title": "What Are India vs West Indies Match Hidden Fees?",
-          "slot": "afternoon",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-12": {
       "count": 2,
       "events": [
@@ -1265,7 +1242,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-13": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-13T04:24:09.903025+00:00",
+          "title": "Should You Worry About Microsoft Windows 10 End of Support?",
+          "slot": "morning",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-12T11:54:52.848673+00:00"
+  "updated_utc": "2026-12-13T04:24:09.903057+00:00"
 }

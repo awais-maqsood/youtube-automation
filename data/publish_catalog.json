@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-12T11:54:52.846876+00:00",
+  "updated_utc": "2026-12-13T04:24:09.900482+00:00",
   "entries": [
-    {
-      "title": "Union Saint-Gilloise vs Real Sociedad: What Shifted?",
-      "opener": "How did the game dynamic completely shift?",
-      "cta": "",
-      "trend": "Union Saint-Gilloise vs Real Sociedad",
-      "utc": "2026-10-15T16:49:44.536157+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Union Saint-Gilloise vs Real Sociedad: What Shifted?",
-      "opener": "How did the game dynamic completely shift?",
-      "cta": "Did Union Saint-Gilloise vs Real Sociedad surprise you? Comment below.",
-      "trend": "Union Saint-Gilloise vs Real Sociedad",
-      "utc": "2026-10-15T16:56:45.685120+00:00",
-      "source": "upload.success",
-      "app_id": "union_saint_gilloise_vs_real_sociedad",
-      "youtube_id": "-AmDS5P2g3I"
-    },
     {
       "title": "How Morris Chestnut Became Hollywood's Top Star",
       "opener": "Why is Morris Chestnut everywhere lately?",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "facebook_marketplace",
       "youtube_id": "SjeM-hfSARQ"
+    },
+    {
+      "title": "Should You Worry About Microsoft Windows 10 End of Support?",
+      "opener": "Windows 10 support ending raises security concerns",
+      "cta": "",
+      "trend": "Microsoft Windows 10 end of support",
+      "utc": "2026-12-13T04:16:37.953389+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Should You Worry About Microsoft Windows 10 End of Support?",
+      "opener": "Windows 10 support ending raises security concerns",
+      "cta": "Is Windows 10 safe after support ends?",
+      "trend": "Microsoft Windows 10 end of support",
+      "utc": "2026-12-13T04:24:09.898375+00:00",
+      "source": "upload.success",
+      "app_id": "microsoft_windows_10_end_of_support",
+      "youtube_id": "aNJ5eDwS_kc"
     }
   ]
 }
