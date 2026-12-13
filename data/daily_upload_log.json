@@ -1244,16 +1244,22 @@
       ]
     },
     "2026-12-13": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-13T04:24:09.903025+00:00",
           "title": "Should You Worry About Microsoft Windows 10 End of Support?",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-13T09:40:50.660000+00:00",
+          "title": "Should You Worry About Android Malware Now?",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-13T04:24:09.903057+00:00"
+  "updated_utc": "2026-12-13T09:40:50.660038+00:00"
 }
