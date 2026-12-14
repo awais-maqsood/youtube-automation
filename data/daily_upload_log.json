@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-10-12": {
-      "count": 2,
-      "events": [
-        {
-          "utc": "2026-10-12T01:18:35.869967+00:00",
-          "title": "Landman Season 3\u2019s Bold Viral Moment Explained",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-12T21:20:23.516855+00:00",
-          "title": "How GTA 6 Lucia Leak Changes Game Expectations",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-13": {
       "count": 3,
       "events": [
@@ -1259,7 +1242,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-14": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-14T03:48:35.313110+00:00",
+          "title": "Stop overreading WhatsApp update",
+          "slot": "morning",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-13T09:40:50.660038+00:00"
+  "updated_utc": "2026-12-14T03:48:35.313142+00:00"
 }

@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-13T09:40:50.656905+00:00",
+  "updated_utc": "2026-12-14T03:48:35.310499+00:00",
   "entries": [
-    {
-      "title": "Cleveland Ohio Weather Shifts Like Never Before",
-      "opener": "Big changes hit Cleveland skies fast",
-      "cta": "",
-      "trend": "Cleveland Ohio Weather",
-      "utc": "2026-10-17T00:18:37.310125+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Cleveland Ohio Weather Shifts Like Never Before",
-      "opener": "Big changes hit Cleveland skies fast",
-      "cta": "Did Cleveland Ohio Weather surprise you? Comment below.",
-      "trend": "Cleveland Ohio Weather",
-      "utc": "2026-10-17T00:25:47.969095+00:00",
-      "source": "upload.success",
-      "app_id": "cleveland_ohio_weather",
-      "youtube_id": "FeDt0S2ueGE"
-    },
     {
       "title": "Jennifer Connelly's Biggest Controversies Exposed",
       "opener": "What sparked Jennifer Connelly's major controversies?",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "android_malware",
       "youtube_id": "iHhygGfjORY"
+    },
+    {
+      "title": "Stop overreading WhatsApp update",
+      "opener": "Decide if the WhatsApp update fits you",
+      "cta": "",
+      "trend": "WhatsApp update",
+      "utc": "2026-12-14T03:41:05.453966+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Stop overreading WhatsApp update",
+      "opener": "Decide if the WhatsApp update fits you",
+      "cta": "Is the new WhatsApp update useful for you?",
+      "trend": "WhatsApp update",
+      "utc": "2026-12-14T03:48:35.308473+00:00",
+      "source": "upload.success",
+      "app_id": "whatsapp_update",
+      "youtube_id": "7v8f0KTH3Ys"
     }
   ]
 }
