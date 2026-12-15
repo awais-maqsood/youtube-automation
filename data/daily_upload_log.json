@@ -1238,16 +1238,22 @@
       ]
     },
     "2026-12-15": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-15T10:04:46.299440+00:00",
           "title": "Warning: Should You Get Xbox Game Pass?",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-15T16:05:59.591292+00:00",
+          "title": "Apple iCloud Private Relay Leak? What To Do",
+          "slot": "evening",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-15T10:04:46.299461+00:00"
+  "updated_utc": "2026-12-15T16:05:59.591327+00:00"
 }

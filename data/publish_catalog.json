@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-15T10:04:46.297677+00:00",
+  "updated_utc": "2026-12-15T16:05:59.589019+00:00",
   "entries": [
-    {
-      "title": "What Really Changed with Ashton Daniels?",
-      "opener": "Ashton Daniels sees big changes now",
-      "cta": "",
-      "trend": "Ashton Daniels",
-      "utc": "2026-10-17T23:56:50.139785+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "What Really Changed with Ashton Daniels?",
-      "opener": "Ashton Daniels sees big changes now",
-      "cta": "Where do you stand on Ashton Daniels? Tell me in comments.",
-      "trend": "Ashton Daniels",
-      "utc": "2026-10-18T00:03:09.147723+00:00",
-      "source": "upload.success",
-      "app_id": "ashton_daniels",
-      "youtube_id": "CRDUksRrhOE"
-    },
     {
       "title": "Nintendo Switch 2 Launch Won't Meet Expectations",
       "opener": "Why the next Switch might disappoint",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "xbox_game_pass",
       "youtube_id": "jQ63Seeo3Ek"
+    },
+    {
+      "title": "Apple iCloud Private Relay Leak? What To Do",
+      "opener": "Fix your iCloud privacy weaknesses now",
+      "cta": "",
+      "trend": "Apple iCloud",
+      "utc": "2026-12-15T15:59:10.466373+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Apple iCloud Private Relay Leak? What To Do",
+      "opener": "Fix your iCloud privacy weaknesses now",
+      "cta": "Should you keep using Apple iCloud Private Relay?",
+      "trend": "Apple iCloud",
+      "utc": "2026-12-15T16:05:59.587367+00:00",
+      "source": "upload.success",
+      "app_id": "apple_icloud",
+      "youtube_id": "amHYOoyyvMo"
     }
   ]
 }
