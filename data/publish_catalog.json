@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-14T10:04:07.404296+00:00",
+  "updated_utc": "2026-12-15T10:04:46.297677+00:00",
   "entries": [
-    {
-      "title": "Inside Virginia vs SMU, stripped down",
-      "opener": "How Did Virginia vs SMU Get So Heated?",
-      "cta": "",
-      "trend": "Virginia vs SMU",
-      "utc": "2026-10-17T15:25:30.881075+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Inside Virginia vs SMU, stripped down",
-      "opener": "How Did Virginia vs SMU Get So Heated?",
-      "cta": "What’s your take on the Virginia vs SMU spat?",
-      "trend": "Virginia vs SMU",
-      "utc": "2026-10-17T15:32:30.993095+00:00",
-      "source": "upload.success",
-      "app_id": "virginia_vs_smu",
-      "youtube_id": "7VdtIO068c4"
-    },
     {
       "title": "What Really Changed with Ashton Daniels?",
       "opener": "Ashton Daniels sees big changes now",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_gemini_ai",
       "youtube_id": "BnWLSgyzEA4"
+    },
+    {
+      "title": "Warning: Should You Get Xbox Game Pass?",
+      "opener": "Xbox Game Pass isn't for everyone",
+      "cta": "",
+      "trend": "Xbox Game Pass",
+      "utc": "2026-12-15T09:58:17.887020+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Warning: Should You Get Xbox Game Pass?",
+      "opener": "Xbox Game Pass isn't for everyone",
+      "cta": "Is Xbox Game Pass worth the subscription cost?",
+      "trend": "Xbox Game Pass",
+      "utc": "2026-12-15T10:04:46.296241+00:00",
+      "source": "upload.success",
+      "app_id": "xbox_game_pass",
+      "youtube_id": "jQ63Seeo3Ek"
     }
   ]
 }

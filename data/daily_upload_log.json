@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-10-13": {
-      "count": 3,
-      "events": [
-        {
-          "utc": "2026-10-13T03:04:52.197756+00:00",
-          "title": "Tobey Maguire Ice Spice Link Isn\u2019t Real",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-13T19:19:06.929931+00:00",
-          "title": "Cardi B Drops New Music Update Today",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-13T21:55:38.929071+00:00",
-          "title": "Why Lioness Season 3 Surprises Everyone",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-14": {
       "count": 2,
       "events": [
@@ -1259,7 +1236,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-15": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-15T10:04:46.299440+00:00",
+          "title": "Warning: Should You Get Xbox Game Pass?",
+          "slot": "morning",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-14T10:04:07.406263+00:00"
+  "updated_utc": "2026-12-15T10:04:46.299461+00:00"
 }
