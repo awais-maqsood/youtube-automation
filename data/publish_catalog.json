@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-16T09:53:14.072015+00:00",
+  "updated_utc": "2026-12-16T21:06:21.080183+00:00",
   "entries": [
-    {
-      "title": "Is John Wick Really That Unstoppable?",
-      "opener": "How lethal is John Wick, really?",
-      "cta": "",
-      "trend": "John Wick",
-      "utc": "2026-10-19T00:07:06.804744+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Is John Wick Really That Unstoppable?",
-      "opener": "How lethal is John Wick, really?",
-      "cta": "Agree on John Wick? Reply in comments.",
-      "trend": "John Wick",
-      "utc": "2026-10-19T00:14:11.599449+00:00",
-      "source": "upload.success",
-      "app_id": "john_wick",
-      "youtube_id": "5NZkMl0CNV8"
-    },
     {
       "title": "What Sparked Jason Sudeikis Controversy Timeline?",
       "opener": "Jason Sudeikis controversy events unfold fast",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "youtube_premium",
       "youtube_id": "Y4mp4YxpGm0"
+    },
+    {
+      "title": "Should You Trust Apple Intelligence Now?",
+      "opener": "Apple Intelligence is improving fast and safe",
+      "cta": "",
+      "trend": "Apple Intelligence",
+      "utc": "2026-12-16T20:58:58.168457+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Should You Trust Apple Intelligence Now?",
+      "opener": "Apple Intelligence is improving fast and safe",
+      "cta": "Should Apple Intelligence handle your personal data?",
+      "trend": "Apple Intelligence",
+      "utc": "2026-12-16T21:06:21.078099+00:00",
+      "source": "upload.success",
+      "app_id": "apple_intelligence",
+      "youtube_id": "fqO43QwV9Pk"
     }
   ]
 }
