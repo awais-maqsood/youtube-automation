@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-15T16:05:59.589019+00:00",
+  "updated_utc": "2026-12-16T05:58:19.232871+00:00",
   "entries": [
-    {
-      "title": "Nintendo Switch 2 Launch Won't Meet Expectations",
-      "opener": "Why the next Switch might disappoint",
-      "cta": "",
-      "trend": "Nintendo Switch 2 launch",
-      "utc": "2026-10-18T15:45:53.301873+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Nintendo Switch 2 Launch Won't Meet Expectations",
-      "opener": "Why the next Switch might disappoint",
-      "cta": "Did Nintendo Switch 2 launch surprise you? Comment below.",
-      "trend": "Nintendo Switch 2 launch",
-      "utc": "2026-10-18T15:52:09.486212+00:00",
-      "source": "upload.success",
-      "app_id": "nintendo_switch_2_launch",
-      "youtube_id": "3L0pyNIbywo"
-    },
     {
       "title": "Garrett Wilson Isn’t Just a Rookie Surprise",
       "opener": "Garrett Wilson’s impact goes way beyond expectations",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "apple_icloud",
       "youtube_id": "amHYOoyyvMo"
+    },
+    {
+      "title": "Don't buy the panic around TeraBox",
+      "opener": "Consider your needs before using TeraBox",
+      "cta": "",
+      "trend": "TeraBox",
+      "utc": "2026-12-16T05:51:19.726776+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Don't buy the panic around TeraBox",
+      "opener": "Consider your needs before using TeraBox",
+      "cta": "Is TeraBox right for your storage needs?",
+      "trend": "TeraBox",
+      "utc": "2026-12-16T05:58:19.231156+00:00",
+      "source": "upload.success",
+      "app_id": "terabox",
+      "youtube_id": "Tx0Fh_FK2Z0"
     }
   ]
 }
