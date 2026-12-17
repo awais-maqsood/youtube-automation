@@ -1244,16 +1244,22 @@
       ]
     },
     "2026-12-17": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-17T02:19:34.160049+00:00",
           "title": "Should You Use Meta AI WhatsApp Now?",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-17T17:59:46.074908+00:00",
+          "title": "Should You Install the Apple iPhone iOS Update?",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-17T02:19:34.160077+00:00"
+  "updated_utc": "2026-12-17T17:59:46.074937+00:00"
 }

@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-17T02:19:34.158337+00:00",
+  "updated_utc": "2026-12-17T17:59:46.072380+00:00",
   "entries": [
-    {
-      "title": "Trump Iran Tensions Flare: What Happened?",
-      "opener": "How Trump’s moves shook Iran relations",
-      "cta": "",
-      "trend": "Trump Iran",
-      "utc": "2026-10-20T16:47:42.605362+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Trump Iran Tensions Flare: What Happened?",
-      "opener": "How Trump’s moves shook Iran relations",
-      "cta": "One-line read on Trump Iran — leave a comment.",
-      "trend": "Trump Iran",
-      "utc": "2026-10-20T16:54:59.670927+00:00",
-      "source": "upload.success",
-      "app_id": "trump_iran",
-      "youtube_id": "A2nt9PtZ4Vg"
-    },
     {
       "title": "GTA 6 Release Window Controversy Explained Fast",
       "opener": "When will GTA 6 really drop?",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "meta_ai_whatsapp",
       "youtube_id": "tKIHQwl-kwE"
+    },
+    {
+      "title": "Should You Install the Apple iPhone iOS Update?",
+      "opener": "iOS 27 update is mostly safe right now",
+      "cta": "",
+      "trend": "Apple iPhone iOS update",
+      "utc": "2026-12-17T17:52:21.866773+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Should You Install the Apple iPhone iOS Update?",
+      "opener": "iOS 27 update is mostly safe right now",
+      "cta": "Should you install Apple iPhone iOS update now?",
+      "trend": "Apple iPhone iOS update",
+      "utc": "2026-12-17T17:59:46.070378+00:00",
+      "source": "upload.success",
+      "app_id": "apple_iphone_ios_update",
+      "youtube_id": "dgZv7Y84Stg"
     }
   ]
 }
