@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-16T21:06:21.080183+00:00",
+  "updated_utc": "2026-12-17T02:19:34.158337+00:00",
   "entries": [
-    {
-      "title": "What Sparked Jason Sudeikis Controversy Timeline?",
-      "opener": "Jason Sudeikis controversy events unfold fast",
-      "cta": "",
-      "trend": "Jason Sudeikis",
-      "utc": "2026-10-19T18:40:37.992393+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "What Sparked Jason Sudeikis Controversy Timeline?",
-      "opener": "Jason Sudeikis controversy events unfold fast",
-      "cta": "Thoughts on Jason Sudeikis? Drop a comment.",
-      "trend": "Jason Sudeikis",
-      "utc": "2026-10-19T18:47:32.696978+00:00",
-      "source": "upload.success",
-      "app_id": "jason_sudeikis",
-      "youtube_id": "vIy0NvahwjY"
-    },
     {
       "title": "Trump Iran Tensions Flare: What Happened?",
       "opener": "How Trump’s moves shook Iran relations",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "apple_intelligence",
       "youtube_id": "fqO43QwV9Pk"
+    },
+    {
+      "title": "Should You Use Meta AI WhatsApp Now?",
+      "opener": "Meta controls AI agents on WhatsApp",
+      "cta": "",
+      "trend": "Meta AI WhatsApp",
+      "utc": "2026-12-17T02:12:55.112202+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Should You Use Meta AI WhatsApp Now?",
+      "opener": "Meta controls AI agents on WhatsApp",
+      "cta": "Should you trust Meta’s AI limits on WhatsApp?",
+      "trend": "Meta AI WhatsApp",
+      "utc": "2026-12-17T02:19:34.156978+00:00",
+      "source": "upload.success",
+      "app_id": "meta_ai_whatsapp",
+      "youtube_id": "tKIHQwl-kwE"
     }
   ]
 }
