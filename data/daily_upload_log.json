@@ -1,16 +1,5 @@
 {
   "days": {
-    "2026-10-16": {
-      "count": 1,
-      "events": [
-        {
-          "utc": "2026-10-16T08:12:04.223580+00:00",
-          "title": "How Morris Chestnut Became Hollywood's Top Star",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-17": {
       "count": 3,
       "events": [
@@ -1259,7 +1248,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-18": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-18T01:30:30.164797+00:00",
+          "title": "Is Anthropic Claude Safe to Use Now?",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-17T17:59:46.074937+00:00"
+  "updated_utc": "2026-12-18T01:30:30.164855+00:00"
 }

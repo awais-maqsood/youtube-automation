@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-17T17:59:46.072380+00:00",
+  "updated_utc": "2026-12-18T01:30:30.162135+00:00",
   "entries": [
-    {
-      "title": "GTA 6 Release Window Controversy Explained Fast",
-      "opener": "When will GTA 6 really drop?",
-      "cta": "",
-      "trend": "GTA 6 release window",
-      "utc": "2026-10-20T20:28:28.812967+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "GTA 6 Release Window Controversy Explained Fast",
-      "opener": "When will GTA 6 really drop?",
-      "cta": "One-line read on GTA 6 release window — leave a comment.",
-      "trend": "GTA 6 release window",
-      "utc": "2026-10-20T20:35:27.072635+00:00",
-      "source": "upload.success",
-      "app_id": "gta_6_release_window",
-      "youtube_id": "gkLF7rGHhKE"
-    },
     {
       "title": "Why Ezra Frech Faces Recent Controversy Explained",
       "opener": "Controversy surrounds Ezra Frech now",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "apple_iphone_ios_update",
       "youtube_id": "dgZv7Y84Stg"
+    },
+    {
+      "title": "Is Anthropic Claude Safe to Use Now?",
+      "opener": "Anthropic Claude is generally safe today",
+      "cta": "",
+      "trend": "Anthropic Claude",
+      "utc": "2026-12-18T01:23:02.937716+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Is Anthropic Claude Safe to Use Now?",
+      "opener": "Anthropic Claude is generally safe today",
+      "cta": "Is Anthropic Claude safe for your data?",
+      "trend": "Anthropic Claude",
+      "utc": "2026-12-18T01:30:30.160065+00:00",
+      "source": "upload.success",
+      "app_id": "anthropic_claude",
+      "youtube_id": "ZlDZvDJby3M"
     }
   ]
 }
