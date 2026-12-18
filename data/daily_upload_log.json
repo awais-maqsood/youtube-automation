@@ -1250,16 +1250,22 @@
       ]
     },
     "2026-12-18": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-18T01:30:30.164797+00:00",
           "title": "Is Anthropic Claude Safe to Use Now?",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-18T17:45:15.207135+00:00",
+          "title": "Could PlayStation Plus outage flip the whole chat?",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-18T01:30:30.164855+00:00"
+  "updated_utc": "2026-12-18T17:45:15.207172+00:00"
 }
