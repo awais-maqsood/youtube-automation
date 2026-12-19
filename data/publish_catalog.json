@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-18T17:45:15.204292+00:00",
+  "updated_utc": "2026-12-19T01:17:19.202410+00:00",
   "entries": [
-    {
-      "title": "Food Lion Facts You Didn’t Know Before",
-      "opener": "Think you know Food Lion? Think again!",
-      "cta": "",
-      "trend": "Food Lion",
-      "utc": "2026-10-21T08:28:31.639089+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Food Lion Facts You Didn’t Know Before",
-      "opener": "Think you know Food Lion? Think again!",
-      "cta": "Where do you stand on Food Lion? Tell me in comments.",
-      "trend": "Food Lion",
-      "utc": "2026-10-21T08:35:32.900121+00:00",
-      "source": "upload.success",
-      "app_id": "food_lion",
-      "youtube_id": "YNo_L6_pUXk"
-    },
     {
       "title": "Watch This: Amazon FTC Settlement Refund Eligibility Guide",
       "opener": "Check if you qualify for an Amazon refund now",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "playstation_plus_outage",
       "youtube_id": "1TyKLZxRELI"
+    },
+    {
+      "title": "Instagram update not working? Here's the fix",
+      "opener": "Instagram outages fixed—get back online now",
+      "cta": "",
+      "trend": "Instagram update",
+      "utc": "2026-12-19T01:09:53.504126+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Instagram update not working? Here's the fix",
+      "opener": "Instagram outages fixed—get back online now",
+      "cta": "Is your Instagram update still not working?",
+      "trend": "Instagram update",
+      "utc": "2026-12-19T01:17:19.200389+00:00",
+      "source": "upload.success",
+      "app_id": "instagram_update",
+      "youtube_id": "7j-2hU3Sh4U"
     }
   ]
 }
