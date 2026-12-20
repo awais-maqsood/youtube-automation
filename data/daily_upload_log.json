@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-10-18": {
-      "count": 3,
-      "events": [
-        {
-          "utc": "2026-10-18T00:03:09.150334+00:00",
-          "title": "What Really Changed with Ashton Daniels?",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-18T15:52:09.488654+00:00",
-          "title": "Nintendo Switch 2 Launch Won't Meet Expectations",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-18T19:30:50.805390+00:00",
-          "title": "Garrett Wilson Isn\u2019t Just a Rookie Surprise",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-19": {
       "count": 2,
       "events": [
@@ -1259,7 +1236,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-20": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-20T00:51:16.303576+00:00",
+          "title": "Samsung Galaxy Update Not Installing? Fix It Now",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-19T17:00:56.418278+00:00"
+  "updated_utc": "2026-12-20T00:51:16.303608+00:00"
 }

@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-19T17:00:56.414215+00:00",
+  "updated_utc": "2026-12-20T00:51:16.300841+00:00",
   "entries": [
-    {
-      "title": "Paige Spiranac’s Comeback Isn’t What You Think",
-      "opener": "Why Paige’s image just did a 180",
-      "cta": "",
-      "trend": "Paige Spiranac",
-      "utc": "2026-10-22T20:30:33.616449+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Paige Spiranac’s Comeback Isn’t What You Think",
-      "opener": "Why Paige’s image just did a 180",
-      "cta": "What is your take on Paige Spiranac? Comment below.",
-      "trend": "Paige Spiranac",
-      "utc": "2026-10-22T20:37:41.596658+00:00",
-      "source": "upload.success",
-      "app_id": "paige_spiranac",
-      "youtube_id": "MwTgiLwqDP0"
-    },
     {
       "title": "Why William, Prince of Wales Is Not Who You Expect",
       "opener": "William’s role just took a surprising turn",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "microsoft_copilot",
       "youtube_id": "6e4bBny3zzg"
+    },
+    {
+      "title": "Samsung Galaxy Update Not Installing? Fix It Now",
+      "opener": "Fix your Galaxy update installation today",
+      "cta": "",
+      "trend": "Samsung Galaxy update",
+      "utc": "2026-12-20T00:43:40.171502+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Samsung Galaxy Update Not Installing? Fix It Now",
+      "opener": "Fix your Galaxy update installation today",
+      "cta": "Is your Samsung Galaxy update stuck or safe?",
+      "trend": "Samsung Galaxy update",
+      "utc": "2026-12-20T00:51:16.298800+00:00",
+      "source": "upload.success",
+      "app_id": "samsung_galaxy_update",
+      "youtube_id": "1nCbYv6qezU"
     }
   ]
 }
