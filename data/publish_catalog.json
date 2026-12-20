@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-20T00:51:16.300841+00:00",
+  "updated_utc": "2026-12-20T17:16:33.440423+00:00",
   "entries": [
-    {
-      "title": "Why William, Prince of Wales Is Not Who You Expect",
-      "opener": "William’s role just took a surprising turn",
-      "cta": "",
-      "trend": "William, Prince of Wales",
-      "utc": "2026-10-24T15:48:20.152004+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Why William, Prince of Wales Is Not Who You Expect",
-      "opener": "William’s role just took a surprising turn",
-      "cta": "Thoughts on William, Prince of Wales? Drop a comment.",
-      "trend": "William, Prince of Wales",
-      "utc": "2026-10-24T15:54:44.134982+00:00",
-      "source": "upload.success",
-      "app_id": "william_prince_of_wales",
-      "youtube_id": "e1P_yCoMrLY"
-    },
     {
       "title": "Pakistan vs Sri Lanka: pulse 537 briefing",
       "opener": "Pulse 537 — quick cut on Pakistan vs Sri Lanka.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "samsung_galaxy_update",
       "youtube_id": "1nCbYv6qezU"
+    },
+    {
+      "title": "Warning: Avoid iPhone Scam Texts and Calls Now",
+      "opener": "Stop iPhone scams with this simple step",
+      "cta": "",
+      "trend": "iPhone scam",
+      "utc": "2026-12-20T17:09:16.802241+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Warning: Avoid iPhone Scam Texts and Calls Now",
+      "opener": "Stop iPhone scams with this simple step",
+      "cta": "How do you protect your iPhone from scams?",
+      "trend": "iPhone scam",
+      "utc": "2026-12-20T17:16:33.438564+00:00",
+      "source": "upload.success",
+      "app_id": "iphone",
+      "youtube_id": "FRSXDSvzq0U"
     }
   ]
 }

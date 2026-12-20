@@ -1238,16 +1238,22 @@
       ]
     },
     "2026-12-20": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-20T00:51:16.303576+00:00",
           "title": "Samsung Galaxy Update Not Installing? Fix It Now",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-20T17:16:33.442911+00:00",
+          "title": "Warning: Avoid iPhone Scam Texts and Calls Now",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-20T00:51:16.303608+00:00"
+  "updated_utc": "2026-12-20T17:16:33.442938+00:00"
 }
