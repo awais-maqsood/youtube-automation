@@ -1,22 +1,5 @@
 {
   "days": {
-    "2026-10-19": {
-      "count": 2,
-      "events": [
-        {
-          "utc": "2026-10-19T00:14:11.603042+00:00",
-          "title": "Is John Wick Really That Unstoppable?",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-19T18:47:32.700487+00:00",
-          "title": "What Sparked Jason Sudeikis Controversy Timeline?",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-20": {
       "count": 2,
       "events": [
@@ -1253,7 +1236,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-21": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-21T01:13:03.268759+00:00",
+          "title": "Warning: Netflix Thriller Streaming Charts Update",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-20T17:16:33.442938+00:00"
+  "updated_utc": "2026-12-21T01:13:03.268793+00:00"
 }
