@@ -1232,16 +1232,22 @@
       ]
     },
     "2026-12-24": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-24T09:15:49.956226+00:00",
           "title": "Spotify Price Drop Problem and Simple Fix",
           "slot": "morning",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-24T09:56:39.742865+00:00",
+          "title": "Google Photos Risk Warning + How to Spot It",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-24T09:15:49.956268+00:00"
+  "updated_utc": "2026-12-24T09:56:39.742895+00:00"
 }
