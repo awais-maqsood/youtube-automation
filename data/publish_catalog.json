@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-24T09:56:39.740524+00:00",
+  "updated_utc": "2026-12-24T18:44:49.620639+00:00",
   "entries": [
-    {
-      "title": "How Duncan Robinson Is Changing NBA Shooting Forever",
-      "opener": "Duncan Robinson’s latest move shocks fans",
-      "cta": "",
-      "trend": "Duncan Robinson",
-      "utc": "2026-10-28T01:09:14.220409+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "How Duncan Robinson Is Changing NBA Shooting Forever",
-      "opener": "Duncan Robinson’s latest move shocks fans",
-      "cta": "Did Duncan Robinson surprise you? Comment below.",
-      "trend": "Duncan Robinson",
-      "utc": "2026-10-28T01:16:14.684366+00:00",
-      "source": "upload.success",
-      "app_id": "duncan_robinson",
-      "youtube_id": "r_JgC2Zr2II"
-    },
     {
       "title": "Taylor Swift Eras Tour Isn't What Fans Expected",
       "opener": "Lead with Taylor Swift Eras Tour.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_photos",
       "youtube_id": "lTt8AUJW9uo"
+    },
+    {
+      "title": "Should You Install the Latest Android Update?",
+      "opener": "Latest Android update is generally safe",
+      "cta": "",
+      "trend": "Android update",
+      "utc": "2026-12-24T18:37:55.573299+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Should You Install the Latest Android Update?",
+      "opener": "Latest Android update is generally safe",
+      "cta": "Is the new Android update safe for you?",
+      "trend": "Android update",
+      "utc": "2026-12-24T18:44:49.619070+00:00",
+      "source": "upload.success",
+      "app_id": "android_update",
+      "youtube_id": "FT86RreJ5rA"
     }
   ]
 }
