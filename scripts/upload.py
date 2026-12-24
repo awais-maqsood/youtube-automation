@@ -133,8 +133,12 @@ def upload_video(
         }
     )
     init_req.get_method = lambda: "POST"
-    with urllib.request.urlopen(init_req) as r:
-        session_uri = r.headers["Location"]
+    try:
+        with urllib.request.urlopen(init_req) as r:
+            session_uri = r.headers["Location"]
+    except urllib.error.HTTPError as e:
+        # YouTube's JSON body carries the real reason (quota, API disabled, no channel)
+        raise RuntimeError(f"YouTube upload init failed HTTP {e.code}: {e.read().decode(errors='replace')}") from e
 
     # Step 2: upload bytes
     chunk = 8 * 1024 * 1024   # 8 MB
