@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-21T01:13:03.266198+00:00",
+  "updated_utc": "2026-12-24T09:15:49.953339+00:00",
   "entries": [
-    {
-      "title": "khalil mack: pulse 230 briefing",
-      "opener": "Pulse 230 — quick cut on khalil mack.",
-      "cta": "",
-      "trend": "khalil mack",
-      "utc": "2026-10-27T17:52:55.168742+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "khalil mack: pulse 230 briefing",
-      "opener": "Pulse 230 — quick cut on khalil mack.",
-      "cta": "Agree on khalil mack? Reply in comments.",
-      "trend": "khalil mack",
-      "utc": "2026-10-27T17:59:40.492644+00:00",
-      "source": "upload.success",
-      "app_id": "khalil_mack",
-      "youtube_id": "9Rrl1DIGe_U"
-    },
     {
       "title": "Garrett Wilson’s Rise: What Actually Changed?",
       "opener": "Look what flipped for Garrett Wilson!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "netflix_thriller_streaming_charts",
       "youtube_id": "qxxOxOyiLiU"
+    },
+    {
+      "title": "Spotify Price Drop Problem and Simple Fix",
+      "opener": "Spotify price dips, here's what to check",
+      "cta": "",
+      "trend": "Spotify price",
+      "utc": "2026-12-24T09:08:22.445611+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Spotify Price Drop Problem and Simple Fix",
+      "opener": "Spotify price dips, here's what to check",
+      "cta": "Is Spotify price drop affecting your subscription?",
+      "trend": "Spotify price",
+      "utc": "2026-12-24T09:15:49.951284+00:00",
+      "source": "upload.success",
+      "app_id": "spotify_price",
+      "youtube_id": "lEdSn8U0Aa4"
     }
   ]
 }
