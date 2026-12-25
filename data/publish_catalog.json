@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-24T18:44:49.620639+00:00",
+  "updated_utc": "2026-12-25T02:29:30.072885+00:00",
   "entries": [
-    {
-      "title": "Taylor Swift Eras Tour Isn't What Fans Expected",
-      "opener": "Lead with Taylor Swift Eras Tour.",
-      "cta": "",
-      "trend": "Taylor Swift Eras Tour",
-      "utc": "2026-10-28T09:32:19.723682+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Taylor Swift Eras Tour Isn't What Fans Expected",
-      "opener": "Lead with Taylor Swift Eras Tour.",
-      "cta": "What’s your take on Eras Tour hype?",
-      "trend": "Taylor Swift Eras Tour",
-      "utc": "2026-10-28T09:39:25.735245+00:00",
-      "source": "upload.success",
-      "app_id": "taylor_swift_eras_tour",
-      "youtube_id": "R8_yocQCAOg"
-    },
     {
       "title": "Jacob Misiorowski World Series Decision: pulse 826 briefing",
       "opener": "Pulse 826 — quick cut on Jacob Misiorowski World Series Decision.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "android_update",
       "youtube_id": "FT86RreJ5rA"
+    },
+    {
+      "title": "OpenAI ChatGPT update causing issues? Fix it now",
+      "opener": "Get your ChatGPT update running smoothly today",
+      "cta": "",
+      "trend": "OpenAI ChatGPT",
+      "utc": "2026-12-25T02:22:49.995591+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "OpenAI ChatGPT update causing issues? Fix it now",
+      "opener": "Get your ChatGPT update running smoothly today",
+      "cta": "Should you install the latest OpenAI ChatGPT update?",
+      "trend": "OpenAI ChatGPT",
+      "utc": "2026-12-25T02:29:30.071257+00:00",
+      "source": "upload.success",
+      "app_id": "openai_chatgpt",
+      "youtube_id": "50srM1KDrxw"
     }
   ]
 }
