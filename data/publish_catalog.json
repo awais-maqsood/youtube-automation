@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-25T02:29:30.072885+00:00",
+  "updated_utc": "2026-12-25T18:45:21.483395+00:00",
   "entries": [
-    {
-      "title": "Jacob Misiorowski World Series Decision: pulse 826 briefing",
-      "opener": "Pulse 826 — quick cut on Jacob Misiorowski World Series Decision.",
-      "cta": "",
-      "trend": "Jacob Misiorowski World Series Decision",
-      "utc": "2026-10-28T18:18:29.705306+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Jacob Misiorowski World Series Decision: pulse 826 briefing",
-      "opener": "Pulse 826 — quick cut on Jacob Misiorowski World Series Decision.",
-      "cta": "Thoughts on Jacob Misiorowski World Series Decision? Drop a comment.",
-      "trend": "Jacob Misiorowski World Series Decision",
-      "utc": "2026-10-28T18:25:38.784345+00:00",
-      "source": "upload.success",
-      "app_id": "jacob_misiorowski_world_series_decision",
-      "youtube_id": "BZFEzvh4IjI"
-    },
     {
       "title": "How the GTA 6 Release Window Shapes Gaming",
       "opener": "GTA 6 launch timing decoded!",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "openai_chatgpt",
       "youtube_id": "50srM1KDrxw"
+    },
+    {
+      "title": "Warning: YouTube TV Outage Hits Multiview Users",
+      "opener": "Multiview Support Ends on Your Devices",
+      "cta": "",
+      "trend": "YouTube TV outage",
+      "utc": "2026-12-25T18:38:32.172224+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Warning: YouTube TV Outage Hits Multiview Users",
+      "opener": "Multiview Support Ends on Your Devices",
+      "cta": "Is your YouTube TV multiview still working?",
+      "trend": "YouTube TV outage",
+      "utc": "2026-12-25T18:45:21.481724+00:00",
+      "source": "upload.success",
+      "app_id": "youtube_tv_outage",
+      "youtube_id": "WlWIMFNGuXc"
     }
   ]
 }

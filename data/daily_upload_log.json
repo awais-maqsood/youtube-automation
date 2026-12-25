@@ -1232,16 +1232,22 @@
       ]
     },
     "2026-12-25": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-25T02:29:30.075400+00:00",
           "title": "OpenAI ChatGPT update causing issues? Fix it now",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-25T18:45:21.485574+00:00",
+          "title": "Warning: YouTube TV Outage Hits Multiview Users",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-25T02:29:30.075465+00:00"
+  "updated_utc": "2026-12-25T18:45:21.485602+00:00"
 }
