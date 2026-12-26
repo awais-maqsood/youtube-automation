@@ -1238,16 +1238,22 @@
       ]
     },
     "2026-12-26": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-26T02:18:47.151556+00:00",
           "title": "Warning: Snapchat My AI Not Working? Here\u2019s Fix",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-26T17:43:26.055156+00:00",
+          "title": "The quiet angle on Google Gemini AI",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-26T02:18:47.151586+00:00"
+  "updated_utc": "2026-12-26T17:43:26.055181+00:00"
 }

@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-26T02:18:47.149007+00:00",
+  "updated_utc": "2026-12-26T17:43:26.053300+00:00",
   "entries": [
-    {
-      "title": "Trae Young: pulse 962 briefing",
-      "opener": "Pulse 962 — quick cut on Trae Young.",
-      "cta": "",
-      "trend": "Trae Young",
-      "utc": "2026-10-29T01:43:37.263684+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Trae Young: pulse 962 briefing",
-      "opener": "Pulse 962 — quick cut on Trae Young.",
-      "cta": "One-line read on Trae Young — leave a comment.",
-      "trend": "Trae Young",
-      "utc": "2026-10-29T01:50:38.740374+00:00",
-      "source": "upload.success",
-      "app_id": "trae_young",
-      "youtube_id": "Nsnm02j43Bk"
-    },
     {
       "title": "Cambodia: pulse 171 briefing",
       "opener": "Pulse 171 — quick cut on Cambodia.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "snapchat_my_ai",
       "youtube_id": "-Ylb0lv1fhM"
+    },
+    {
+      "title": "The quiet angle on Google Gemini AI",
+      "opener": "Google Gemini AI safety check revealed",
+      "cta": "",
+      "trend": "Google Gemini AI",
+      "utc": "2026-12-26T17:36:51.692158+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "The quiet angle on Google Gemini AI",
+      "opener": "Google Gemini AI safety check revealed",
+      "cta": "Is your Google Gemini AI data protected?",
+      "trend": "Google Gemini AI",
+      "utc": "2026-12-26T17:43:26.051865+00:00",
+      "source": "upload.success",
+      "app_id": "google_gemini_ai",
+      "youtube_id": "DBUvlEZLT4k"
     }
   ]
 }
