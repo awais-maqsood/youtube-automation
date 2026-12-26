@@ -1,16 +1,5 @@
 {
   "days": {
-    "2026-10-22": {
-      "count": 1,
-      "events": [
-        {
-          "utc": "2026-10-22T20:37:41.600381+00:00",
-          "title": "Paige Spiranac\u2019s Comeback Isn\u2019t What You Think",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-24": {
       "count": 1,
       "events": [
@@ -1247,7 +1236,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-26": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-26T02:18:47.151556+00:00",
+          "title": "Warning: Snapchat My AI Not Working? Here\u2019s Fix",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-25T18:45:21.485602+00:00"
+  "updated_utc": "2026-12-26T02:18:47.151586+00:00"
 }

@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-25T18:45:21.483395+00:00",
+  "updated_utc": "2026-12-26T02:18:47.149007+00:00",
   "entries": [
-    {
-      "title": "How the GTA 6 Release Window Shapes Gaming",
-      "opener": "GTA 6 launch timing decoded!",
-      "cta": "",
-      "trend": "GTA 6 release window",
-      "utc": "2026-10-28T21:37:27.651317+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "How the GTA 6 Release Window Shapes Gaming",
-      "opener": "GTA 6 launch timing decoded!",
-      "cta": "What’s your take on GTA 6 timing?",
-      "trend": "GTA 6 release window",
-      "utc": "2026-10-28T21:43:49.017728+00:00",
-      "source": "upload.success",
-      "app_id": "gta_6_release_window",
-      "youtube_id": "tdiaB3-HGCc"
-    },
     {
       "title": "Trae Young: pulse 962 briefing",
       "opener": "Pulse 962 — quick cut on Trae Young.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "youtube_tv_outage",
       "youtube_id": "WlWIMFNGuXc"
+    },
+    {
+      "title": "Warning: Snapchat My AI Not Working? Here’s Fix",
+      "opener": "Snapchat My AI may need resetting now",
+      "cta": "",
+      "trend": "Snapchat My AI",
+      "utc": "2026-12-26T02:11:33.502742+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Warning: Snapchat My AI Not Working? Here’s Fix",
+      "opener": "Snapchat My AI may need resetting now",
+      "cta": "How do you fix Snapchat My AI problems?",
+      "trend": "Snapchat My AI",
+      "utc": "2026-12-26T02:18:47.146966+00:00",
+      "source": "upload.success",
+      "app_id": "snapchat_my_ai",
+      "youtube_id": "-Ylb0lv1fhM"
     }
   ]
 }
