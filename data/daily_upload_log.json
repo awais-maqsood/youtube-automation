@@ -1244,16 +1244,22 @@
       ]
     },
     "2026-12-27": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-27T01:28:11.148839+00:00",
           "title": "Amazon Prime moved the goalposts",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-27T18:05:30.770289+00:00",
+          "title": "Google Pixel Update Missing? How to Fix It",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-27T01:28:11.148865+00:00"
+  "updated_utc": "2026-12-27T18:05:30.770322+00:00"
 }
