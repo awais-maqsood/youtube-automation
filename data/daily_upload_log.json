@@ -1,16 +1,5 @@
 {
   "days": {
-    "2026-10-24": {
-      "count": 1,
-      "events": [
-        {
-          "utc": "2026-10-24T15:54:44.137605+00:00",
-          "title": "Why William, Prince of Wales Is Not Who You Expect",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-10-27": {
       "count": 3,
       "events": [
@@ -1253,7 +1242,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2026-12-27": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2026-12-27T01:28:11.148839+00:00",
+          "title": "Amazon Prime moved the goalposts",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-26T17:43:26.055181+00:00"
+  "updated_utc": "2026-12-27T01:28:11.148865+00:00"
 }
