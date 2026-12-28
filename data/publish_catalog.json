@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-27T18:05:30.767717+00:00",
+  "updated_utc": "2026-12-28T02:08:48.381886+00:00",
   "entries": [
-    {
-      "title": "Serena Williams: pulse 664 briefing",
-      "opener": "Pulse 664 — quick cut on Serena Williams.",
-      "cta": "",
-      "trend": "Serena Williams",
-      "utc": "2026-10-29T21:45:12.364609+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Serena Williams: pulse 664 briefing",
-      "opener": "Pulse 664 — quick cut on Serena Williams.",
-      "cta": "What is your take on Serena Williams? Comment below.",
-      "trend": "Serena Williams",
-      "utc": "2026-10-29T21:52:15.899546+00:00",
-      "source": "upload.success",
-      "app_id": "serena_williams",
-      "youtube_id": "hTU59ktSEMM"
-    },
     {
       "title": "Grizzlies vs Trail Blazers: pulse 232 briefing",
       "opener": "Pulse 232 — quick cut on Grizzlies vs Trail Blazers.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_pixel_update",
       "youtube_id": "8cIhzffYO9s"
+    },
+    {
+      "title": "Stakes rising around PlayStation Network",
+      "opener": "PlayStation Network safety needs a checkup",
+      "cta": "",
+      "trend": "PlayStation Network",
+      "utc": "2026-12-28T02:00:56.552065+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Stakes rising around PlayStation Network",
+      "opener": "PlayStation Network safety needs a checkup",
+      "cta": "Is PlayStation Network safe enough for gaming?",
+      "trend": "PlayStation Network",
+      "utc": "2026-12-28T02:08:48.379858+00:00",
+      "source": "upload.success",
+      "app_id": "playstation_network",
+      "youtube_id": "jvXW0U__T3k"
     }
   ]
 }
