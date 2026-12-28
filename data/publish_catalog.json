@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-28T02:08:48.381886+00:00",
+  "updated_utc": "2026-12-28T22:24:10.849672+00:00",
   "entries": [
-    {
-      "title": "Grizzlies vs Trail Blazers: pulse 232 briefing",
-      "opener": "Pulse 232 — quick cut on Grizzlies vs Trail Blazers.",
-      "cta": "",
-      "trend": "Grizzlies vs Trail Blazers",
-      "utc": "2026-10-30T01:50:57.851993+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Grizzlies vs Trail Blazers: pulse 232 briefing",
-      "opener": "Pulse 232 — quick cut on Grizzlies vs Trail Blazers.",
-      "cta": "Where do you stand on Grizzlies vs Trail Blazers? Tell me in comments.",
-      "trend": "Grizzlies vs Trail Blazers",
-      "utc": "2026-10-30T01:58:00.534710+00:00",
-      "source": "upload.success",
-      "app_id": "grizzlies_vs_trail_blazers",
-      "youtube_id": "9u6tT1TIfao"
-    },
     {
       "title": "What Sparked Alexandra Eala's Latest Controversy?",
       "opener": "Here’s the Alexandra Eala controversy story",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "playstation_network",
       "youtube_id": "jvXW0U__T3k"
+    },
+    {
+      "title": "National Grid Power Outage Warning: Scam Risks Now",
+      "opener": "Beware fake outage alerts right now",
+      "cta": "",
+      "trend": "National Grid power outage",
+      "utc": "2026-12-28T22:17:35.256487+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "National Grid Power Outage Warning: Scam Risks Now",
+      "opener": "Beware fake outage alerts right now",
+      "cta": "How can you spot a fake outage call?",
+      "trend": "National Grid power outage",
+      "utc": "2026-12-28T22:24:10.848261+00:00",
+      "source": "upload.success",
+      "app_id": "national_grid_power_outage",
+      "youtube_id": "wPzzWX30gJk"
     }
   ]
 }

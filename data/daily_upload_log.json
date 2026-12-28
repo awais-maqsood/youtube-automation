@@ -1238,16 +1238,22 @@
       ]
     },
     "2026-12-28": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-28T02:08:48.384502+00:00",
           "title": "Stakes rising around PlayStation Network",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-28T22:24:10.851573+00:00",
+          "title": "National Grid Power Outage Warning: Scam Risks Now",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-28T02:08:48.384532+00:00"
+  "updated_utc": "2026-12-28T22:24:10.851595+00:00"
 }
