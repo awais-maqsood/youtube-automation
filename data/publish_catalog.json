@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-28T22:24:10.849672+00:00",
+  "updated_utc": "2026-12-29T04:17:43.877970+00:00",
   "entries": [
-    {
-      "title": "What Sparked Alexandra Eala's Latest Controversy?",
-      "opener": "Here’s the Alexandra Eala controversy story",
-      "cta": "",
-      "trend": "Alexandra Eala",
-      "utc": "2026-10-30T09:52:49.944895+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "What Sparked Alexandra Eala's Latest Controversy?",
-      "opener": "Here’s the Alexandra Eala controversy story",
-      "cta": "Did Alexandra Eala surprise you? Comment below.",
-      "trend": "Alexandra Eala",
-      "utc": "2026-10-30T09:59:12.391526+00:00",
-      "source": "upload.success",
-      "app_id": "alexandra_eala",
-      "youtube_id": "t8J575Lo-hg"
-    },
     {
       "title": "Why Ochai Agbaji Won't Boost Your Team's Value",
       "opener": "Ochai Agbaji isn’t a magic money fix",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "national_grid_power_outage",
       "youtube_id": "wPzzWX30gJk"
+    },
+    {
+      "title": "Warning About Apple iCloud Data Risk",
+      "opener": "Watch out for iCloud data risks now",
+      "cta": "",
+      "trend": "Apple iCloud",
+      "utc": "2026-12-29T04:11:10.494197+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Warning About Apple iCloud Data Risk",
+      "opener": "Watch out for iCloud data risks now",
+      "cta": "How do you spot iCloud scam attempts?",
+      "trend": "Apple iCloud",
+      "utc": "2026-12-29T04:17:43.876587+00:00",
+      "source": "upload.success",
+      "app_id": "apple_icloud",
+      "youtube_id": "ORv9TlvKZMM"
     }
   ]
 }
