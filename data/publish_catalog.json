@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-29T04:17:43.877970+00:00",
+  "updated_utc": "2026-12-29T19:57:37.247045+00:00",
   "entries": [
-    {
-      "title": "Why Ochai Agbaji Won't Boost Your Team's Value",
-      "opener": "Ochai Agbaji isn’t a magic money fix",
-      "cta": "",
-      "trend": "Ochai Agbaji",
-      "utc": "2026-10-30T17:57:32.249986+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Why Ochai Agbaji Won't Boost Your Team's Value",
-      "opener": "Ochai Agbaji isn’t a magic money fix",
-      "cta": "Where do you stand on Ochai Agbaji? Tell me in comments.",
-      "trend": "Ochai Agbaji",
-      "utc": "2026-10-30T18:04:38.832731+00:00",
-      "source": "upload.success",
-      "app_id": "ochai_agbaji",
-      "youtube_id": "sn7oRsSMiUs"
-    },
     {
       "title": "Why Reese Witherspoon Hello Sunshine Layoffs Sparked Debate",
       "opener": "Inside the Reese Witherspoon layoffs drama",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "apple_icloud",
       "youtube_id": "ORv9TlvKZMM"
+    },
+    {
+      "title": "Ignore the loud take on Facebook Marketplace scam",
+      "opener": "Watch for scams on Facebook Marketplace now",
+      "cta": "",
+      "trend": "Facebook Marketplace scam",
+      "utc": "2026-12-29T19:51:05.992334+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Ignore the loud take on Facebook Marketplace scam",
+      "opener": "Watch for scams on Facebook Marketplace now",
+      "cta": "Is Facebook Marketplace scam risk too high?",
+      "trend": "Facebook Marketplace scam",
+      "utc": "2026-12-29T19:57:37.245744+00:00",
+      "source": "upload.success",
+      "app_id": "facebook_marketplace",
+      "youtube_id": "ho5G2MMiiT0"
     }
   ]
 }

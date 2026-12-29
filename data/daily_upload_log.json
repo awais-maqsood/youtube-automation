@@ -1226,16 +1226,22 @@
       ]
     },
     "2026-12-29": {
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "utc": "2026-12-29T04:17:43.879755+00:00",
           "title": "Warning About Apple iCloud Data Risk",
           "slot": "evening",
           "source": "upload.success"
+        },
+        {
+          "utc": "2026-12-29T19:57:37.248732+00:00",
+          "title": "Ignore the loud take on Facebook Marketplace scam",
+          "slot": "morning",
+          "source": "upload.success"
         }
       ]
     }
   },
-  "updated_utc": "2026-12-29T04:17:43.879777+00:00"
+  "updated_utc": "2026-12-29T19:57:37.248752+00:00"
 }
