@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-29T19:57:37.247045+00:00",
+  "updated_utc": "2026-12-30T02:43:15.796231+00:00",
   "entries": [
-    {
-      "title": "Why Reese Witherspoon Hello Sunshine Layoffs Sparked Debate",
-      "opener": "Inside the Reese Witherspoon layoffs drama",
-      "cta": "",
-      "trend": "Reese Witherspoon Hello Sunshine layoffs",
-      "utc": "2026-10-30T21:26:14.438778+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Why Reese Witherspoon Hello Sunshine Layoffs Sparked Debate",
-      "opener": "Inside the Reese Witherspoon layoffs drama",
-      "cta": "What is your take on Reese Witherspoon Hello Sunshine layoffs? Comment below.",
-      "trend": "Reese Witherspoon Hello Sunshine layoffs",
-      "utc": "2026-10-30T21:33:27.976784+00:00",
-      "source": "upload.success",
-      "app_id": "reese_witherspoon_hello_sunshine_layoffs",
-      "youtube_id": "YFGF94ty5FA"
-    },
     {
       "title": "Lakers vs Warriors: The Unexpected Shift Explained",
       "opener": "Why the game isn’t what you think",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "facebook_marketplace",
       "youtube_id": "ho5G2MMiiT0"
+    },
+    {
+      "title": "Read Google Chrome update without the noise",
+      "opener": "Google Chrome update showed up loud.",
+      "cta": "",
+      "trend": "Google Chrome update",
+      "utc": "2026-12-30T02:36:12.103094+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Read Google Chrome update without the noise",
+      "opener": "Google Chrome update showed up loud.",
+      "cta": "Google Chrome update. What's fueling Google Chrome update?. Not everyone buys the Google Chrome update take. Search interest jumped fast. Takes online are already splitting. People want a clean read now.",
+      "trend": "Google Chrome update",
+      "utc": "2026-12-30T02:43:15.794240+00:00",
+      "source": "upload.success",
+      "app_id": "google_chrome_update",
+      "youtube_id": "AL8SYV-_1w8"
     }
   ]
 }
