@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2026-12-30T02:43:15.796231+00:00",
+  "updated_utc": "2026-12-30T23:34:38.127616+00:00",
   "entries": [
-    {
-      "title": "Lakers vs Warriors: The Unexpected Shift Explained",
-      "opener": "Why the game isn’t what you think",
-      "cta": "",
-      "trend": "Lakers vs Warriors",
-      "utc": "2026-10-31T01:30:01.045692+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Lakers vs Warriors: The Unexpected Shift Explained",
-      "opener": "Why the game isn’t what you think",
-      "cta": "Thoughts on Lakers vs Warriors? Drop a comment.",
-      "trend": "Lakers vs Warriors",
-      "utc": "2026-10-31T01:37:12.037812+00:00",
-      "source": "upload.success",
-      "app_id": "lakers_vs_warriors",
-      "youtube_id": "raFNEuY5PXw"
-    },
     {
       "title": "Watch This Ohio High School Football Scores Drama",
       "opener": "Explosive events rocked Ohio high school football",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "google_chrome_update",
       "youtube_id": "AL8SYV-_1w8"
+    },
+    {
+      "title": "Meta AI WhatsApp vs the expected story",
+      "opener": "Meta AI WhatsApp raises privacy questions now",
+      "cta": "",
+      "trend": "Meta AI WhatsApp",
+      "utc": "2026-12-30T23:28:03.546738+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "Meta AI WhatsApp vs the expected story",
+      "opener": "Meta AI WhatsApp raises privacy questions now",
+      "cta": "Is Meta AI WhatsApp safe to use now?",
+      "trend": "Meta AI WhatsApp",
+      "utc": "2026-12-30T23:34:38.126227+00:00",
+      "source": "upload.success",
+      "app_id": "meta_ai_whatsapp",
+      "youtube_id": "k-iihb7uA_A"
     }
   ]
 }
