@@ -1,34 +1,5 @@
 {
   "days": {
-    "2026-10-31": {
-      "count": 4,
-      "events": [
-        {
-          "utc": "2026-10-31T01:37:12.042228+00:00",
-          "title": "Lakers vs Warriors: The Unexpected Shift Explained",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-31T09:36:50.956847+00:00",
-          "title": "Watch This Ohio High School Football Scores Drama",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-31T17:17:45.121020+00:00",
-          "title": "Jon Gruden's ROI Impact on Productivity Explained",
-          "slot": "afternoon",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-10-31T20:33:26.440238+00:00",
-          "title": "What if Ajax vs AZ sticks?",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-11-01": {
       "count": 4,
       "events": [
@@ -1211,7 +1182,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2027-01-01": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2027-01-01T13:24:54.720851+00:00",
+          "title": "Is WhatsApp Update Safe to Install?",
+          "slot": "morning",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2026-12-31T02:31:47.585812+00:00"
+  "updated_utc": "2027-01-01T13:24:54.720879+00:00"
 }
