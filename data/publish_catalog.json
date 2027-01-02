@@ -1,24 +1,6 @@
 {
-  "updated_utc": "2027-01-01T19:50:51.009629+00:00",
+  "updated_utc": "2027-01-02T02:52:56.977363+00:00",
   "entries": [
-    {
-      "title": "Jabari Walker Latest Update: What Changed?",
-      "opener": "Big news around Jabari Walker just dropped",
-      "cta": "",
-      "trend": "Jabari Walker",
-      "utc": "2026-11-01T00:58:19.916775+00:00",
-      "source": "title_history"
-    },
-    {
-      "title": "Jabari Walker Latest Update: What Changed?",
-      "opener": "Big news around Jabari Walker just dropped",
-      "cta": "Thoughts on Jabari Walker? Drop a comment.",
-      "trend": "Jabari Walker",
-      "utc": "2026-11-01T01:04:41.341160+00:00",
-      "source": "upload.success",
-      "app_id": "jabari_walker",
-      "youtube_id": "Gv4OoBlX7ds"
-    },
     {
       "title": "latest news: pulse 457 briefing",
       "opener": "Pulse 457 — quick cut on latest news.",
@@ -2700,6 +2682,24 @@
       "source": "upload.success",
       "app_id": "jeff_bezos_ai_workweek_predictions",
       "youtube_id": "_whS8rLm_BI"
+    },
+    {
+      "title": "TikTok Shop just stole the spotlight",
+      "opener": "TikTok Shop is booming—should you try it?",
+      "cta": "",
+      "trend": "TikTok Shop",
+      "utc": "2027-01-02T02:45:27.135824+00:00",
+      "source": "title_history"
+    },
+    {
+      "title": "TikTok Shop just stole the spotlight",
+      "opener": "TikTok Shop is booming—should you try it?",
+      "cta": "Is TikTok Shop worth downloading for you?",
+      "trend": "TikTok Shop",
+      "utc": "2027-01-02T02:52:56.975353+00:00",
+      "source": "upload.success",
+      "app_id": "tiktok_shop",
+      "youtube_id": "V7ciqzaE7a4"
     }
   ]
 }

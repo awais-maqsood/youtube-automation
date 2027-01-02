@@ -1,34 +1,5 @@
 {
   "days": {
-    "2026-11-01": {
-      "count": 4,
-      "events": [
-        {
-          "utc": "2026-11-01T01:04:41.344177+00:00",
-          "title": "Jabari Walker Latest Update: What Changed?",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-11-01T10:27:45.643271+00:00",
-          "title": "latest news: pulse 457 briefing",
-          "slot": "evening",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-11-01T17:59:35.989793+00:00",
-          "title": "Savannah Guthrie's Career Shift Might Cost You Money",
-          "slot": "afternoon",
-          "source": "upload.success"
-        },
-        {
-          "utc": "2026-11-01T21:13:47.761884+00:00",
-          "title": "Watch This: Latest Update on Damar Hamlin's Condition",
-          "slot": "evening",
-          "source": "upload.success"
-        }
-      ]
-    },
     "2026-11-02": {
       "count": 4,
       "events": [
@@ -1199,7 +1170,18 @@
           "source": "upload.success"
         }
       ]
+    },
+    "2027-01-02": {
+      "count": 1,
+      "events": [
+        {
+          "utc": "2027-01-02T02:52:56.980055+00:00",
+          "title": "TikTok Shop just stole the spotlight",
+          "slot": "evening",
+          "source": "upload.success"
+        }
+      ]
     }
   },
-  "updated_utc": "2027-01-01T19:50:51.012117+00:00"
+  "updated_utc": "2027-01-02T02:52:56.980085+00:00"
 }
